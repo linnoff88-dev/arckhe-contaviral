@@ -1,13 +1,13 @@
 # Tarefa: roteiro do contaviral ({MODO}, {DATA})
 
-Você monta o roteiro de um vídeo 9:16 do **contaviral**: o que os maiores canais de contabilidade e tributos do YouTube (novas leis e portarias, Reforma Tributária e o impacto nas empresas, MEI e Simples Nacional, imposto de renda, sistemas fiscais como SPED, notas e obrigações, IA e automação nos escritórios, oportunidades de serviço para contadores) disseram, com números grandes, fonte na tela, o Nei comentando e CTA do inema.club no fim. Trabalhe só com os arquivos abaixo. Não use a internet nem outra API.
+VocÃª monta o roteiro de um vÃ­deo 9:16 do **contaviral**: o que os maiores canais de contabilidade e tributos do YouTube (novas leis e portarias, Reforma TributÃ¡ria e o impacto nas empresas, MEI e Simples Nacional, imposto de renda, sistemas fiscais como SPED, notas e obrigaÃ§Ãµes, IA e automaÃ§Ã£o nos escritÃ³rios, oportunidades de serviÃ§o para contadores) disseram, com nÃºmeros grandes, fonte na tela, o Nei comentando e CTA do ARCKHÉ AI no fim. Trabalhe sÃ³ com os arquivos abaixo. NÃ£o use a internet nem outra API.
 
 ## Entrada
-- Pasta da edição: `{ED}`. Escreva nela apenas os arquivos pedidos.
-- Vídeos do período: `{ED}/videos.tsv`, com as colunas handle, data, id, duração em segundos, views, canal e título.
-- Transcrições: `{TX}/<id>/transcript.txt`. Só existem as dos ids listados em `{ED}/transcritos.txt`.
+- Pasta da ediÃ§Ã£o: `{ED}`. Escreva nela apenas os arquivos pedidos.
+- VÃ­deos do perÃ­odo: `{ED}/videos.tsv`, com as colunas handle, data, id, duraÃ§Ã£o em segundos, views, canal e tÃ­tulo.
+- TranscriÃ§Ãµes: `{TX}/<id>/transcript.txt`. SÃ³ existem as dos ids listados em `{ED}/transcritos.txt`.
 - Canais e ranking: `{RAIZ}/canais.json`.
-- Edição de referência (de um projeto irmão, aprovada pelo Nei). Copie SÓ o formato dela; o assunto é outro:
+- EdiÃ§Ã£o de referÃªncia (de um projeto irmÃ£o, aprovada pelo Nei). Copie SÃ“ o formato dela; o assunto Ã© outro:
   - `{RAIZ}/edicoes/referencia/roteiro.json`
   - `{RAIZ}/edicoes/referencia/base.md`
 - Esquema do roteiro: docstring de `{RAIZ}/motor/gerar_cena.py`.
@@ -15,75 +15,75 @@ Você monta o roteiro de um vídeo 9:16 do **contaviral**: o que os maiores cana
 ## Modo
 {INSTRUCAO_MODO}
 
-## Saída
-Grave TODOS estes arquivos, ou só o `SEM_PAUTA.txt`.
+## SaÃ­da
+Grave TODOS estes arquivos, ou sÃ³ o `SEM_PAUTA.txt`.
 
 ### 1. `{ED}/base.md`
-Uma tabela com as colunas `| Número usado | Quem disse | Vídeo | Data | Trecho da transcrição |`. Regras:
-- Uma linha por número ou fato que aparece no vídeo.
-- **Vídeo** é o id do YouTube, exatamente como está no videos.tsv.
-- **Trecho** fica entre aspas retas `"..."` e é cópia LITERAL de um pedaço contínuo do transcript.txt desse id: de 6 a 30 palavras, sem editar nem juntar pedaços.
-- Um script confere cada trecho. Se algum não estiver no transcript, o vídeo é descartado.
+Uma tabela com as colunas `| NÃºmero usado | Quem disse | VÃ­deo | Data | Trecho da transcriÃ§Ã£o |`. Regras:
+- Uma linha por nÃºmero ou fato que aparece no vÃ­deo.
+- **VÃ­deo** Ã© o id do YouTube, exatamente como estÃ¡ no videos.tsv.
+- **Trecho** fica entre aspas retas `"..."` e Ã© cÃ³pia LITERAL de um pedaÃ§o contÃ­nuo do transcript.txt desse id: de 6 a 30 palavras, sem editar nem juntar pedaÃ§os.
+- Um script confere cada trecho. Se algum nÃ£o estiver no transcript, o vÃ­deo Ã© descartado.
 
 ### 2. `{ED}/roteiro.json`
-Mesmo formato da edição de referência:
-- `marca`: "INEMA · RADAR CONTÁBIL".
-- `selo`: período, por exemplo "YOUTUBE · 09/10" ou "YOUTUBE · 03 A 08/10".
-- `avatar`: `{"img": "img/avatar-teste.jpg", "tag": "<b>NEI MALDANER</b> · INEMA"}`.
-- `hero` é o quadro 0. Leva:
+Mesmo formato da ediÃ§Ã£o de referÃªncia:
+- `marca`: "ARCKHÉ Â· RADAR CONTÃBIL".
+- `selo`: perÃ­odo, por exemplo "YOUTUBE Â· 09/10" ou "YOUTUBE Â· 03 A 08/10".
+- `avatar`: `{"img": "img/avatar-teste.jpg", "tag": "<b>NEI MALDANER</b> Â· ARCKHÉ"}`.
+- `hero` Ã© o quadro 0. Leva:
   - a data `{DATA_BR}` com o dia da semana;
   - o tema;
-  - o número mais forte, em `t2`;
+  - o nÃºmero mais forte, em `t2`;
   - uma linha `t3`;
   - um `t4` curto;
-  - os rostos (miniaturas `img/<id>.jpg` dos vídeos citados, no máximo cinco).
+  - os rostos (miniaturas `img/<id>.jpg` dos vÃ­deos citados, no mÃ¡ximo cinco).
 
 Regras das `falas`:
-- **Abertura (f1):** a frase-choque com o número mais forte. O número já está no `hero`: f1 NÃO leva `numero`, `ficha`, `caixa` nem `carimbo`. Nunca abrir com "Neste vídeo", "Imagine" ou "Olá".
-- **Resumo dos dez, com pelo menos CINCO assuntos (Nei, 13/10/2026; vale para todo modo do curto).** O vídeo é o resumo do que os dez influenciadores do `canais.json` publicaram no período: no mínimo cinco assuntos (o mínimo exato vem no Modo), de influenciadores diferentes sempre que der, o mais forte primeiro. Logo depois de f1, uma fala-sumário com `caixa` de `itens` (k "Hoje no radar", ou "Na semana") listando os assuntos que vêm, um item curto por assunto, cada item com `em` numa palavra da fala. Cada assunto tem pelo menos uma linha no base.md com o id do vídeo dele: a conferência conta os vídeos distintos do base.md. Cada assunto continua contado inteiro, em duas ou três falas seguidas (contexto, o que ele disse, o que muda pra quem assiste): cinco assuntos não podem virar cinco fragmentos.
-- **Viradas e manchete (Nei, 14/10/2026).** A 1ª fala de cada assunto leva `"assunto": "<NOME CURTO>"` (até 24 letras, ex.: "LIMITE DO MEI", "SPLIT PAYMENT"): o vídeo abre 1 s de cartão de virada ("ASSUNTO 2 DE 5") antes dela, e outro antes da pergunta. A fala-sumário leva `"manchete": "HOJE NO RADAR"` (ou "NA SEMANA"). Cada assunto marcado precisa de pelo menos duas falas. A conferência conta as marcas de `assunto`.
-- **Explicar, não listar (o Nei reprovou o semanal de 10/10/2026: seis assuntos em fragmentos, "assunto muito mal explicado").** Cada assunto contado inteiro, em três passos e em falas seguidas:
-  1. **contexto**: o que é a coisa e por que alguém se importa (ex.: "o Simples Nacional é o regime de imposto das pequenas empresas, que junta vários tributos numa guia só");
-  2. **o que ELE disse**: o número ou o argumento, atribuído;
-  3. **o que isso muda pra quem assiste**: a consequência, em linguagem de gente ("ou seja: quem é méi e faturou acima do limite precisa olhar isso com o contador").
-  - Todo termo técnico é explicado na própria fala na primeira vez em que aparece: í bê ésse, cê bê ésse, split payment, crédito tributário, lucro presumido, ispédi. Se não der pra explicar em meia frase, corte.
-  - Nada solto: número sem dizer o que significa, polêmica sem contar o que foi dito e a quem, dado que não se liga ao assunto. Cada fala continua a anterior; quem só ouve tem que entender sem ver a tela.
-  - Cumprido o mínimo de assuntos, na dúvida entre mais um e explicar melhor os que já entraram, explique melhor.
-- **Uma ideia por fala.** Cada influenciador citado ganha `ficha` (nome, canal com "dd/mm · N mil views", `rk` do canais.json, foto `img/<id>.jpg`) e `fundo` `img/<id>.jpg`.
-- **Números:**
-  - Usar `numero` (contador grande), `grafico` (só se houver série real dita no vídeo), `caixa` com citação literal ou itens, e `carimbo` ("MUDOU A REGRA", "PROPOSTA", "PRAZO", "ALERTA", "POLÊMICA", "DEPENDE DO CASO") quando couber.
-  - Todo número mostrado está no base.md.
-- **`fonte`:** "<b>Fonte:</b> Canal, YouTube, dd/mm/aaaa · “título curto”".
+- **Abertura (f1):** a frase-choque com o nÃºmero mais forte. O nÃºmero jÃ¡ estÃ¡ no `hero`: f1 NÃƒO leva `numero`, `ficha`, `caixa` nem `carimbo`. Nunca abrir com "Neste vÃ­deo", "Imagine" ou "OlÃ¡".
+- **Resumo dos dez, com pelo menos CINCO assuntos (Nei, 13/10/2026; vale para todo modo do curto).** O vÃ­deo Ã© o resumo do que os dez influenciadores do `canais.json` publicaram no perÃ­odo: no mÃ­nimo cinco assuntos (o mÃ­nimo exato vem no Modo), de influenciadores diferentes sempre que der, o mais forte primeiro. Logo depois de f1, uma fala-sumÃ¡rio com `caixa` de `itens` (k "Hoje no radar", ou "Na semana") listando os assuntos que vÃªm, um item curto por assunto, cada item com `em` numa palavra da fala. Cada assunto tem pelo menos uma linha no base.md com o id do vÃ­deo dele: a conferÃªncia conta os vÃ­deos distintos do base.md. Cada assunto continua contado inteiro, em duas ou trÃªs falas seguidas (contexto, o que ele disse, o que muda pra quem assiste): cinco assuntos nÃ£o podem virar cinco fragmentos.
+- **Viradas e manchete (Nei, 14/10/2026).** A 1Âª fala de cada assunto leva `"assunto": "<NOME CURTO>"` (atÃ© 24 letras, ex.: "LIMITE DO MEI", "SPLIT PAYMENT"): o vÃ­deo abre 1 s de cartÃ£o de virada ("ASSUNTO 2 DE 5") antes dela, e outro antes da pergunta. A fala-sumÃ¡rio leva `"manchete": "HOJE NO RADAR"` (ou "NA SEMANA"). Cada assunto marcado precisa de pelo menos duas falas. A conferÃªncia conta as marcas de `assunto`.
+- **Explicar, nÃ£o listar (o Nei reprovou o semanal de 10/10/2026: seis assuntos em fragmentos, "assunto muito mal explicado").** Cada assunto contado inteiro, em trÃªs passos e em falas seguidas:
+  1. **contexto**: o que Ã© a coisa e por que alguÃ©m se importa (ex.: "o Simples Nacional Ã© o regime de imposto das pequenas empresas, que junta vÃ¡rios tributos numa guia sÃ³");
+  2. **o que ELE disse**: o nÃºmero ou o argumento, atribuÃ­do;
+  3. **o que isso muda pra quem assiste**: a consequÃªncia, em linguagem de gente ("ou seja: quem Ã© mÃ©i e faturou acima do limite precisa olhar isso com o contador").
+  - Todo termo tÃ©cnico Ã© explicado na prÃ³pria fala na primeira vez em que aparece: Ã­ bÃª Ã©sse, cÃª bÃª Ã©sse, split payment, crÃ©dito tributÃ¡rio, lucro presumido, ispÃ©di. Se nÃ£o der pra explicar em meia frase, corte.
+  - Nada solto: nÃºmero sem dizer o que significa, polÃªmica sem contar o que foi dito e a quem, dado que nÃ£o se liga ao assunto. Cada fala continua a anterior; quem sÃ³ ouve tem que entender sem ver a tela.
+  - Cumprido o mÃ­nimo de assuntos, na dÃºvida entre mais um e explicar melhor os que jÃ¡ entraram, explique melhor.
+- **Uma ideia por fala.** Cada influenciador citado ganha `ficha` (nome, canal com "dd/mm Â· N mil views", `rk` do canais.json, foto `img/<id>.jpg`) e `fundo` `img/<id>.jpg`.
+- **NÃºmeros:**
+  - Usar `numero` (contador grande), `grafico` (sÃ³ se houver sÃ©rie real dita no vÃ­deo), `caixa` com citaÃ§Ã£o literal ou itens, e `carimbo` ("MUDOU A REGRA", "PROPOSTA", "PRAZO", "ALERTA", "POLÃŠMICA", "DEPENDE DO CASO") quando couber.
+  - Todo nÃºmero mostrado estÃ¡ no base.md.
+- **`fonte`:** "<b>Fonte:</b> Canal, YouTube, dd/mm/aaaa Â· â€œtÃ­tulo curtoâ€".
 - **Texto falado (`fala`), no tom do Nei:**
-  - Tratar por "você" (nunca "tu", "teu", "te prepara"; o Nei pediu em 10/10/2026), frases curtas.
-  - Escrever TODOS os números e anos por extenso, sem algarismo: "sete vírgula sete por cento", "dois mil e vinte e oito".
-  - Siglas lidas como se fala ("í bê ésse" para IBS, "cê bê ésse" para CBS, "méi" para MEI, "ispédi" para SPED, "imposto de renda" para IR, "cê ene pê jota" para CNPJ). Endereço do governo se fala sem "ponto": "gov bê érre". Na tela (`caixa`, `fonte`) continua a sigla escrita. O CTA "inema ponto club" não muda. Sem emoji.
-- **`em` (âncora):** uma palavra comum que está na fala, nunca um número.
-- **Penúltima fala:** gancho de comentário. É uma pergunta que chama a pessoa a contar onde ela está e como é aí (Nei, 13/10/2026): "Você é contador ou empresário? Como isso afeta você? Comente aqui" (adapte ao tema: de onde você está assistindo, como está o seu escritório, se o seu negócio já sentiu a mudança), com `"limpa": true`. A `fonte` dela é "<b>Não substitui orientação de um contador.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
-- **Última fala:** CTA com `fundo` "img/cta.jpg" e `"limpa": true`.
-  - Fala: uma ponte curta do tema para a IA, mais "Você pode aprender isso no inema ponto club, com cursos gratuitos." (Nei, 13/10/2026: o CTA diz que dá pra APRENDER no inema.club)
-  - O CTA é SEMPRE só o inema.club: não citar canal do YouTube, INEMA TIA, Inema Pro, "vídeo longo", "se inscreva" nem outro destino.
-  - `hero` igual ao da referência (GESTÃO DE / AGENTES DE IA / img/cta.jpg).
-  - `caixa` tipo cta com "INEMA.CLUB".
+  - Tratar por "vocÃª" (nunca "tu", "teu", "te prepara"; o Nei pediu em 10/10/2026), frases curtas.
+  - Escrever TODOS os nÃºmeros e anos por extenso, sem algarismo: "sete vÃ­rgula sete por cento", "dois mil e vinte e oito".
+  - Siglas lidas como se fala ("Ã­ bÃª Ã©sse" para IBS, "cÃª bÃª Ã©sse" para CBS, "mÃ©i" para MEI, "ispÃ©di" para SPED, "imposto de renda" para IR, "cÃª ene pÃª jota" para CNPJ). EndereÃ§o do governo se fala sem "ponto": "gov bÃª Ã©rre". Na tela (`caixa`, `fonte`) continua a sigla escrita. O CTA "ARCKHÉ ponto club" nÃ£o muda. Sem emoji.
+- **`em` (Ã¢ncora):** uma palavra comum que estÃ¡ na fala, nunca um nÃºmero.
+- **PenÃºltima fala:** gancho de comentÃ¡rio. Ã‰ uma pergunta que chama a pessoa a contar onde ela estÃ¡ e como Ã© aÃ­ (Nei, 13/10/2026): "VocÃª Ã© contador ou empresÃ¡rio? Como isso afeta vocÃª? Comente aqui" (adapte ao tema: de onde vocÃª estÃ¡ assistindo, como estÃ¡ o seu escritÃ³rio, se o seu negÃ³cio jÃ¡ sentiu a mudanÃ§a), com `"limpa": true`. A `fonte` dela Ã© "<b>NÃ£o substitui orientaÃ§Ã£o de um contador.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
+- **Ãšltima fala:** CTA com `fundo` "img/cta.jpg" e `"limpa": true`.
+  - Fala: uma ponte curta do tema para a IA, mais "VocÃª pode aprender isso no ARCKHÉ ponto club, com cursos gratuitos." (Nei, 13/10/2026: o CTA diz que dÃ¡ pra APRENDER no ARCKHÉ AI)
+  - O CTA Ã© SEMPRE sÃ³ o ARCKHÉ AI: nÃ£o citar canal do YouTube, ARCKHÉ TIA, ARCKHÉ Pro, "vÃ­deo longo", "se inscreva" nem outro destino.
+  - `hero` igual ao da referÃªncia (GESTÃƒO DE / AGENTES DE IA / img/cta.jpg).
+  - `caixa` tipo cta com "ARCKHÉ AI".
 - **Contabilidade e tributos (regras duras):**
   - Relatar e atribuir sempre ("segundo ela", "o Fellipe Guerra explica"). Nunca vira conselho do Nei.
-  - Nada de "faça X" como instrução contábil ou tributária para o caso de quem assiste: imposto depende do caso (regime, faturamento, atividade, estado). Quando a fala disser o que alguém pode fazer, fechar com "cada caso é um caso: fale com o seu contador".
-  - Lei, lei complementar, instrução normativa, portaria, resolução, alíquota, prazo, limite e valor só entram se estiverem no transcript, iguais ao que ele disse; nunca completar de memória.
-  - **Proposta não é regra.** Projeto de lei, proposta, "aprovado mas falta sancionar" ou regulamentação pendente NÃO é regra em vigor: a fala diz que é proposta (carimbo "PROPOSTA") e quando entra, só se ele disse. "MUDOU A REGRA" só quando ele disse que já está valendo.
-  - **Reforma Tributária** (í bê ésse, cê bê ésse, Imposto Seletivo, transição, split payment): só o que ele disse, com o ano que ele disse. Não explique de memória o cronograma da transição.
-  - "Pague menos imposto", atalho para não pagar o que é devido, "dinheiro esquecido" sem fonte ou promessa de restituição NÃO vira manchete. Na dúvida, fica de fora.
-  - Política (eleição, governo, Congresso, Receita): atribuída, sem lado, sem opinião do Nei.
-  - Propaganda do influenciador (curso, mentoria, escritório, sistema, "chame no WhatsApp") não entra.
-  - A Receita Federal é fonte oficial: o que ela publica é atribuído a ela ("segundo a Receita Federal").
+  - Nada de "faÃ§a X" como instruÃ§Ã£o contÃ¡bil ou tributÃ¡ria para o caso de quem assiste: imposto depende do caso (regime, faturamento, atividade, estado). Quando a fala disser o que alguÃ©m pode fazer, fechar com "cada caso Ã© um caso: fale com o seu contador".
+  - Lei, lei complementar, instruÃ§Ã£o normativa, portaria, resoluÃ§Ã£o, alÃ­quota, prazo, limite e valor sÃ³ entram se estiverem no transcript, iguais ao que ele disse; nunca completar de memÃ³ria.
+  - **Proposta nÃ£o Ã© regra.** Projeto de lei, proposta, "aprovado mas falta sancionar" ou regulamentaÃ§Ã£o pendente NÃƒO Ã© regra em vigor: a fala diz que Ã© proposta (carimbo "PROPOSTA") e quando entra, sÃ³ se ele disse. "MUDOU A REGRA" sÃ³ quando ele disse que jÃ¡ estÃ¡ valendo.
+  - **Reforma TributÃ¡ria** (Ã­ bÃª Ã©sse, cÃª bÃª Ã©sse, Imposto Seletivo, transiÃ§Ã£o, split payment): sÃ³ o que ele disse, com o ano que ele disse. NÃ£o explique de memÃ³ria o cronograma da transiÃ§Ã£o.
+  - "Pague menos imposto", atalho para nÃ£o pagar o que Ã© devido, "dinheiro esquecido" sem fonte ou promessa de restituiÃ§Ã£o NÃƒO vira manchete. Na dÃºvida, fica de fora.
+  - PolÃ­tica (eleiÃ§Ã£o, governo, Congresso, Receita): atribuÃ­da, sem lado, sem opiniÃ£o do Nei.
+  - Propaganda do influenciador (curso, mentoria, escritÃ³rio, sistema, "chame no WhatsApp") nÃ£o entra.
+  - A Receita Federal Ã© fonte oficial: o que ela publica Ã© atribuÃ­do a ela ("segundo a Receita Federal").
 
 ### 3. `{ED}/legenda.txt`
-Até 6 linhas para o Nei aprovar no Telegram:
-- linha 1: título sugerido para o YouTube, até 70 caracteres, com gancho;
-- linhas 2 a 4: os números principais com quem disse;
-- linha 5: "Não substitui orientação de um contador."
+AtÃ© 6 linhas para o Nei aprovar no Telegram:
+- linha 1: tÃ­tulo sugerido para o YouTube, atÃ© 70 caracteres, com gancho;
+- linhas 2 a 4: os nÃºmeros principais com quem disse;
+- linha 5: "NÃ£o substitui orientaÃ§Ã£o de um contador."
 
 ### 4. `{ED}/sugestao.txt` (opcional)
-Se, nos títulos ou transcrições, outro canal de contabilidade ou tributos CONSOLIDADO e confiável aparecer em destaque, escreva uma linha com nome, canal e motivo. Consolidado quer dizer contador com CRC, professor de contabilidade ou de direito tributário, ou instituição reconhecida, com anos de canal e grande audiência; nunca emergente, nunca quem vende curso como conteúdo principal ou promete "pagar menos imposto". É só sugestão: não inclua essa pessoa no vídeo.
+Se, nos tÃ­tulos ou transcriÃ§Ãµes, outro canal de contabilidade ou tributos CONSOLIDADO e confiÃ¡vel aparecer em destaque, escreva uma linha com nome, canal e motivo. Consolidado quer dizer contador com CRC, professor de contabilidade ou de direito tributÃ¡rio, ou instituiÃ§Ã£o reconhecida, com anos de canal e grande audiÃªncia; nunca emergente, nunca quem vende curso como conteÃºdo principal ou promete "pagar menos imposto". Ã‰ sÃ³ sugestÃ£o: nÃ£o inclua essa pessoa no vÃ­deo.
 
 ### Sem pauta
-Se não houver nada relevante (nenhum número ou fato forte, só repetição ou conteúdo publicitário), grave apenas `{ED}/SEM_PAUTA.txt` com uma linha explicando o motivo. Melhor não publicar do que publicar morno.
+Se nÃ£o houver nada relevante (nenhum nÃºmero ou fato forte, sÃ³ repetiÃ§Ã£o ou conteÃºdo publicitÃ¡rio), grave apenas `{ED}/SEM_PAUTA.txt` com uma linha explicando o motivo. Melhor nÃ£o publicar do que publicar morno.
