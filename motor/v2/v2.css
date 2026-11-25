@@ -1,4 +1,4 @@
-/* Explicavideos v2 â€” design system (dark cARCKHÉ, Ã¢mbar ARCKHÉ). Coordenadas em px de um quadro 1920Ã—1080. */
+/* Explicavideos v2 ê¢â¬â design system (dark cARCKHê, êÂ¢mbar ARCKHê). Coordenadas em px de um quadro 1920êâ1080. */
 @font-face{font-family:"MontBlack";src:url("mont-black.ttf")}
 @font-face{font-family:"MontX";src:url("mont-xbold.ttf")}
 @font-face{font-family:"Mono";src:url("mono.ttf")}
@@ -17,7 +17,7 @@ html,body{margin:0;background:var(--bg);overflow:hidden}
 .pip video{position:absolute;left:0;top:0;width:406px;height:228px;object-fit:cover}
 .pip-tag{position:absolute;left:1478px;top:274px;width:406px;z-index:30;font-family:"Mono";font-size:17px;letter-spacing:.18em;color:var(--dim);text-align:right}
 .pip-tag b{color:var(--amber);font-weight:400}
-/* legenda karaokÃª */
+/* legenda karaokêÂª */
 #caps{position:absolute;left:110px;top:952px;width:1700px;height:100px;z-index:40}
 .cap{position:absolute;left:0;top:0;width:1700px;text-align:center;font-family:"MontX";font-size:36px;line-height:1.25;opacity:0;text-shadow:0 3px 16px rgba(0,0,0,.95)}
 .cap span{color:rgba(238,243,255,.45);display:inline-block;margin:0 .2em}
@@ -124,7 +124,7 @@ html,body{margin:0;background:var(--bg);overflow:hidden}
 /* counter */
 .k-num{position:absolute;text-align:center;font-family:"MontBlack";line-height:1;text-shadow:0 0 50px rgba(62,230,255,.35);white-space:nowrap}
 .k-lab{position:absolute;text-align:center;font-family:"Mono";font-size:26px;letter-spacing:.18em;color:var(--cyan);line-height:1.3}
-/* steps (laboratÃ³rio) */
+/* steps (laboratêÂ³rio) */
 .st-card{position:absolute;top:360px;height:400px;border-radius:24px;background:var(--panel);border:1.5px solid var(--line);box-sizing:border-box}
 .st-card .n{position:absolute;left:22px;top:18px;width:62px;height:62px;border-radius:31px;background:#1b2745;border:2px solid rgba(130,170,255,.45);text-align:center;line-height:58px;font-family:"MontBlack";font-size:28px;box-sizing:border-box}
 .st-card .tx{position:absolute;left:22px;top:104px;right:20px;font-family:"MontX";line-height:1.28}
@@ -173,9 +173,9 @@ html,body{margin:0;background:var(--bg);overflow:hidden}
 /* svg da fonte */
 .sv-wrap{position:absolute;left:120px;top:190px;width:1270px;height:660px;display:flex;align-items:center;justify-content:center}
 .sv-wrap svg{width:1270px;height:660px}
-/* ---------- modo 9:16 (2.3) â€” quadro 1080Ã—1920. As cenas continuam em 1920Ã—1080: a Ã¡rea Ãºtil
-   x 90â€“1420 (1330 px) Ã© escalada por 0.752 para 1000 px (margens de 40) e fica no topo (y 130â€“942);
-   legenda no meio (y 960â€“1090, zona segura das redes); avatar 16:9 na faixa de baixo (y 1110â€“1710). */
+/* ---------- modo 9:16 (2.3) ê¢â¬â quadro 1080êâ1920. As cenas continuam em 1920êâ1080: a êÂ¡rea êÂºtil
+   x 90ê¢â¬â1420 (1330 px) êÂ© escalada por 0.752 para 1000 px (margens de 40) e fica no topo (y 130ê¢â¬â942);
+   legenda no meio (y 960ê¢â¬â1090, zona segura das redes); avatar 16:9 na faixa de baixo (y 1110ê¢â¬â1710). */
 .v916 .full{width:1080px;height:1920px}
 .v916 #bg .bg-grad{background:radial-gradient(900px 900px at 50% 30%,#12203d 0%,#070b16 55%,#03050a 100%)}
 .v916 #bg-grid{left:-100px;top:1250px;width:1280px;height:800px}
@@ -183,7 +183,7 @@ html,body{margin:0;background:var(--bg);overflow:hidden}
 .v916 .pip{left:0;top:1110px;width:1080px;height:600px;border-radius:0;box-shadow:0 -2px 0 rgba(255,182,56,.55),0 -30px 60px rgba(0,0,0,.5)}
 .v916 .pip video{width:1080px;height:600px;object-fit:cover;object-position:50% 20%}
 .v916 .pip-tag{left:40px;top:1735px;width:1000px;font-size:22px;text-align:left}
-.v916 .pip-tag:after{content:"ARCKHÉ AI";position:absolute;right:0;top:0;color:var(--amber);letter-spacing:.12em}
+.v916 .pip-tag:after{content:"ARCKHê AI";position:absolute;right:0;top:0;color:var(--amber);letter-spacing:.12em}
 .v916 #caps{left:40px;top:960px;width:1000px;height:130px}
 .v916 .cap{width:1000px;font-size:46px;line-height:1.2}
 .v916 .cap span{color:rgba(238,243,255,.5);margin:0 .16em}
@@ -191,8 +191,8 @@ html,body{margin:0;background:var(--bg);overflow:hidden}
 .v916 .v2-hdr .kick{font-size:24px}
 .v916 .v2-hdr .ttl{font-size:54px!important;white-space:normal;line-height:1.05}
 .v916 .v2-side,.v916 .v2-take{display:none}
-/* ---------- reel (2.4): perfil do makeshorts (reel-profiles.json). Legenda 1â€“3 palavras grande;
-   hook = capa no frame 0; media = print real do produto. Coordenadas do palco 1920Ã—1080 (escala .752). */
+/* ---------- reel (2.4): perfil do makeshorts (reel-profiles.json). Legenda 1ê¢â¬â3 palavras grande;
+   hook = capa no frame 0; media = print real do produto. Coordenadas do palco 1920êâ1080 (escala .752). */
 .reel .cap{font-size:70px;line-height:1.1;font-family:"MontBlack",sans-serif;text-shadow:0 4px 18px rgba(0,0,0,.85)}
 .reel .cap span{color:#fff;margin:0 .14em}
 .v916.reel #caps{top:945px;height:160px}
@@ -203,13 +203,13 @@ html,body{margin:0;background:var(--bg);overflow:hidden}
 .hk-t .hl{display:inline-block;color:var(--amber)}
 .hk-s{position:absolute;left:130px;width:1250px;top:820px;font-family:"MontX";font-size:40px;color:#e8eefc}
 .md-frame{position:absolute;overflow:hidden;border-radius:26px;border:3px solid rgba(255,182,56,.7);box-shadow:0 30px 80px rgba(0,0,0,.6);background:#0b1020}
-/* contÃªiner com a proporÃ§Ã£o da prÃ³pria imagem: destaques em % caem no mesmo ponto da imagem */
+/* contêÂªiner com a proporêÂ§êÂ£o da prêÂ³pria imagem: destaques em % caem no mesmo ponto da imagem */
 .md-in{position:absolute;left:0;top:0;width:100%}
 .md-img{width:100%;height:auto;display:block}
 .md-hl{position:absolute;border:6px solid var(--amber);border-radius:14px;box-shadow:0 0 0 9999px rgba(3,5,10,.35),0 0 30px rgba(255,182,56,.7)}
 .md-lb{position:absolute;left:90px;width:1330px;text-align:center;font-family:"MontBlack",sans-serif;font-size:52px;color:#fff}
 .md-lb .hl{color:var(--amber)}
-/* reel: zona segura do contrato (6% nas laterais = 65 px; coluna direita de botÃµes abaixo de 45% da altura) */
+/* reel: zona segura do contrato (6% nas laterais = 65 px; coluna direita de botêÂµes abaixo de 45% da altura) */
 .v916.reel .v2-fit{transform:translate(11px,130px) scale(.70)}
 .v916.reel #caps{left:65px;width:950px}
 .v916.reel .cap{width:950px}

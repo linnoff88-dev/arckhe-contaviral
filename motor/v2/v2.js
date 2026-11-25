@@ -1,12 +1,12 @@
-/* Explicavideos v2 â€” biblioteca de cenas explicativas animadas (GSAP, seek-safe).
-   Cada cena = cabeÃ§alho + cartÃ£o lateral + sequÃªncia de "shots". Cada shot Ã© um primitivo de V2.P
-   que recebe tempos jÃ¡ resolvidos (segundos relativos Ã  cena) a partir das palavras faladas. */
+/* Explicavideos v2 ê¢â¬â biblioteca de cenas explicativas animadas (GSAP, seek-safe).
+   Cada cena = cabeêÂ§alho + cartêÂ£o lateral + sequêÂªncia de "shots". Cada shot êÂ© um primitivo de V2.P
+   que recebe tempos jêÂ¡ resolvidos (segundos relativos êÂ  cena) a partir das palavras faladas. */
 (function () {
   const V2 = (window.V2 = { P: {} });
   const NS = 'http://www.w3.org/2000/svg';
   const COLORS = ['#3ee6ff', '#ffb638', '#9a86ff', '#3ef0a0', '#ff5d7a', '#e58bff', '#7dd3fc', '#fde047'];
 
-  // ---------- utilitÃ¡rios
+  // ---------- utilitêÂ¡rios
   const h = (parent, tag, cls, css, html) => {
     const e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -23,11 +23,11 @@
   const lines = (text, px, width) => Math.max(1, Math.ceil(plain(text).length * px * 0.56 / width));
   const def = (v, d) => (v == null || Number.isNaN(v) ? d : v);
   V2.util = { h, esc, rich, fs, rng };
-  // rÃ³tulos fixos por idioma (S.lang vem do build; padrÃ£o pt)
+  // rêÂ³tulos fixos por idioma (S.lang vem do build; padrêÂ£o pt)
   const LBL = {
-    pt: { take: 'PARA LEVAR', scene: 'CENA', inp: 'ENTRADA', out: 'SAÃDA', mod: 'MÃ“DULO', goal: 'OBJETIVO', ex: 'EXERCÃCIO' },
+    pt: { take: 'PARA LEVAR', scene: 'CENA', inp: 'ENTRADA', out: 'SAêÂDA', mod: 'MêâDULO', goal: 'OBJETIVO', ex: 'EXERCêÂCIO' },
     en: { take: 'TAKEAWAY', scene: 'SCENE', inp: 'INPUT', out: 'OUTPUT', mod: 'MODULE', goal: 'GOAL', ex: 'EXERCISE' },
-    es: { take: 'PARA LLEVAR', scene: 'ESCENA', inp: 'ENTRADA', out: 'SALIDA', mod: 'MÃ“DULO', goal: 'OBJETIVO', ex: 'EJERCICIO' },
+    es: { take: 'PARA LLEVAR', scene: 'ESCENA', inp: 'ENTRADA', out: 'SALIDA', mod: 'MêâDULO', goal: 'OBJETIVO', ex: 'EJERCICIO' },
   };
   const tr = (c, k) => (LBL[(c.S && c.S.lang) || 'pt'] || LBL.pt)[k];
 
@@ -72,12 +72,12 @@
     ctx.fade = (el, t, d) => tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: d || 0.35 }, t);
 
     const shots = S.shots || [];
-    // reel (2.4): cena que abre com "hook" em tâ‰ˆ0 nasce pronta â€” o frame 0 jÃ¡ Ã© a capa (nada surge do vazio)
+    // reel (2.4): cena que abre com "hook" em tê¢â°Ë0 nasce pronta ê¢â¬â o frame 0 jêÂ¡ êÂ© a capa (nada surge do vazio)
     const openHook = shots.length && shots[0].type === 'hook' && shots[0].at <= 0.05;
     if (openHook) tl.set(stage, { opacity: 1 }, 0);
     else tl.fromTo(stage, { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0);
-    // Palco nunca vazio: o shot anterior sÃ³ sai quando o PRÃ“XIMO jÃ¡ mostra conteÃºdo (1Âº tween de um
-    // elemento dele), nÃ£o no `at` do prÃ³ximo â€” os itens de um shot costumam entrar sÃ³ nas prÃ³prias deixas.
+    // Palco nunca vazio: o shot anterior sêÂ³ sai quando o PRêâXIMO jêÂ¡ mostra conteêÂºdo (1êÂº tween de um
+    // elemento dele), nêÂ£o no `at` do prêÂ³ximo ê¢â¬â os itens de um shot costumam entrar sêÂ³ nas prêÂ³prias deixas.
     const built = shots.map((shot, i) => {
       let j = i + 1;
       while (j < shots.length && shots[j].keep) j++;
@@ -89,14 +89,14 @@
       const before = tl.getChildren(false, true, false).length;
       fn(box, shot, Object.assign({}, ctx, { T0: t0, T1: t1, box }));
       const own = tl.getChildren(false, true, false).slice(before).filter((tw) => tw.targets().some((el) => el instanceof Node && el !== box && box.contains(el) && !(el.classList && el.classList.contains('v2-lbl'))));
-      // o shot inteiro (rÃ³tulos fixos inclusive) sÃ³ aparece quando o 1Âº conteÃºdo animado entra
+      // o shot inteiro (rêÂ³tulos fixos inclusive) sêÂ³ aparece quando o 1êÂº conteêÂºdo animado entra
       const first = own.length ? Math.max(t0, Math.min(Math.min(...own.map((tw) => tw.startTime())), t1 - 0.2)) : t0;
       if (i === 0 && openHook) tl.set(box, { opacity: 1 }, 0);
       else if (shot.cont) tl.fromTo(box, { opacity: 0 }, { opacity: 1, duration: 0.01, immediateRender: true }, first);
       else tl.fromTo(box, { opacity: 0 }, { opacity: 1, duration: shot.calm ? 0.6 : 0.25, ease: shot.calm ? 'sine.inOut' : 'none' }, Math.max(0, first - (shot.calm ? 0.3 : 0.1)));
       return { t0, t1, j, box, first };
     });
-    // no reel o cabeÃ§alho (capÃ­tulo/tÃ­tulo) nÃ£o ocupa o topo â€” a tela Ã© do gancho e da prova
+    // no reel o cabeêÂ§alho (capêÂ­tulo/têÂ­tulo) nêÂ£o ocupa o topo ê¢â¬â a tela êÂ© do gancho e da prova
     if (!S.reel || S.header) header(ctx, built.length ? built[0].first : S.dur);
     side(ctx);
     built.forEach((b) => {
@@ -143,11 +143,11 @@
   const times = (arr, c, gap) => arr.map((x, i) => def(x.at, c.T0 + 0.35 + i * (gap || 0.5)));
 
   // =====================================================================================
-  // bullets â€” lista de ideias: cartÃµes em linha (â‰¤4 curtos) ou caminho vertical
+  // bullets ê¢â¬â lista de ideias: cartêÂµes em linha (ê¢â°Â¤4 curtos) ou caminho vertical
   V2.P.bullets = function (box, s, c) {
     const items = s.items || [], n = items.length, T = times(items, c);
     const reel = !!(c.S && c.S.reel);
-    // reel: sempre coluna (cards em linha ficam ilegÃ­veis no celular) e fonte ~1,6Ã— (palco Ã© escalado 0,70)
+    // reel: sempre coluna (cards em linha ficam ilegêÂ­veis no celular) e fonte ~1,6êâ (palco êÂ© escalado 0,70)
     const row = reel ? false : (s.layout ? s.layout === 'row' : (n <= 4 && items.every((it) => plain(it.text).length <= 60)));
     const top = s.title ? 260 : 220;
     if (s.title) { const t = h(box, 'div', 'v2-lbl', `left:90px;top:190px;width:1330px;color:var(--cyan);font-size:22px`, esc(s.title)); c.fade(t, c.T0 + 0.1); }
@@ -182,7 +182,7 @@
     }
   };
 
-  // hub â€” um nÃºcleo e as peÃ§as ao redor, ligadas por linhas que se desenham
+  // hub ê¢â¬â um nêÂºcleo e as peêÂ§as ao redor, ligadas por linhas que se desenham
   V2.P.hub = function (box, s, c) {
     const cx = 745, cy = 530, nodes = s.nodes || [], n = nodes.length, T = times(nodes, c, 0.6);
     const svg = fullSvg(box);
@@ -209,7 +209,7 @@
     });
   };
 
-  // pipeline â€” entrada â†’ modelo (esfera de pontos 3D) â†’ saÃ­da
+  // pipeline ê¢â¬â entrada ê¢â â modelo (esfera de pontos 3D) ê¢â â saêÂ­da
   V2.P.pipeline = function (box, s, c) {
     const I = s.input || {}, C = s.core || {}, O = s.output || {};
     const ti = def(I.at, c.T0 + 0.2), tc = def(C.at, c.T0 + 0.1), to = def(O.at, ti + 1.2);
@@ -249,7 +249,7 @@
     [...body.children].forEach((sp, i) => { const tt = typeof toks[i] === 'object' && toks[i].at != null ? toks[i].at : to + 0.3 + i * 0.3; c.tl.fromTo(sp, { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.25, ease: 'back.out(2)' }, tt); });
   };
 
-  // orbs â€” opÃ§Ãµes diferentes (nomes, tamanhos, etiquetas), com destaque opcional
+  // orbs ê¢â¬â opêÂ§êÂµes diferentes (nomes, tamanhos, etiquetas), com destaque opcional
   V2.P.orbs = function (box, s, c) {
     const items = s.items || [], n = items.length;
     const SL = n <= 3 ? [[400, 540], [745, 540], [1090, 540]] : [[330, 420], [820, 370], [1250, 430], [330, 740], [620, 720], [1030, 690], [1250, 780]];
@@ -275,7 +275,7 @@
     }
   };
 
-  // podium â€” "qual Ã© o melhor?": opÃ§Ãµes brigam pelo topo e o pÃ³dio desmorona
+  // podium ê¢â¬â "qual êÂ© o melhor?": opêÂ§êÂµes brigam pelo topo e o pêÂ³dio desmorona
   V2.P.podium = function (box, s, c) {
     const names = (s.names || ['A', 'B', 'C']).slice(0, 6), qa = def(s.question_at, c.T0 + 0.3), col = def(s.collapse_at, c.T1 - 1.5);
     const q = h(box, 'div', 's-line', `top:170px;font-size:${fs(s.question, 90, 60, 16, 50)}px`, plain(s.question).split(' ').map((w) => `<span>${esc(w)}</span>`).join(''));
@@ -304,7 +304,7 @@
     c.tl.fromTo(cr, { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: 'power4.out' }, col + 0.45);
   };
 
-  // statement â€” frase-chave palavra a palavra (no tempo da fala), com risco e troca
+  // statement ê¢â¬â frase-chave palavra a palavra (no tempo da fala), com risco e troca
   const stFont = (text, size) => size || Math.round(Math.max(46, Math.min(fs(text, 84, 50, 18, 70), 1300 / (plain(text).length * 0.6))));
   V2.P.statement = function (box, s, c) {
     const mk = (text, wt, at, y, size) => {
@@ -339,7 +339,7 @@
     }
   };
 
-  // radar â€” critÃ©rios como eixos; requisito vira polÃ­gono; candidatos encaixam ou nÃ£o
+  // radar ê¢â¬â critêÂ©rios como eixos; requisito vira polêÂ­gono; candidatos encaixam ou nêÂ£o
   V2.P.radar = function (box, s, c) {
     const axes = s.axes || [], k = axes.length, C = [745, 600], RAD = 210, T = times(axes, c, 0.9);
     const dir = axes.map((_, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / k; return [Math.cos(a), Math.sin(a)]; });
@@ -369,7 +369,7 @@
     });
     cands.forEach((cd, j) => {
       const t = def(cd.at, c.T1 - 2 + j * 0.8);
-      const card = h(box, 'div', 'r-cand', `top:${520 + j * 80}px`, `<div class="d" style="background:${cd.fit ? '#3ef0a0' : '#9a86ff'}"></div><div class="n">${esc(cd.name)}</div><div class="v" style="color:${cd.fit ? 'var(--mint)' : 'var(--rose)'}">${cd.fit ? 'âœ“' : 'âœ•'} ${esc(cd.note || '')}</div>`);
+      const card = h(box, 'div', 'r-cand', `top:${520 + j * 80}px`, `<div class="d" style="background:${cd.fit ? '#3ef0a0' : '#9a86ff'}"></div><div class="n">${esc(cd.name)}</div><div class="v" style="color:${cd.fit ? 'var(--mint)' : 'var(--rose)'}">${cd.fit ? 'ê¢Åâ' : 'ê¢Åâ¢'} ${esc(cd.note || '')}</div>`);
       c.tl.fromTo(card, { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.3 }, t);
       c.tl.to(st.c, { [j]: 1, duration: 0.45, ease: 'back.out(1.3)' }, t + 0.05);
       if (!cd.fit) { c.tl.to(pc[j], { attr: { stroke: '#ff5d7a' }, duration: 0.2 }, t + 0.5); c.tl.to(st.c, { [j]: 0, duration: 0.35, ease: 'power2.in' }, t + 0.8); }
@@ -377,7 +377,7 @@
     });
   };
 
-  // lanes â€” nomes/ideias separados por funÃ§Ã£o em trilhas
+  // lanes ê¢â¬â nomes/ideias separados por funêÂ§êÂ£o em trilhas
   V2.P.lanes = function (box, s, c) {
     const L = s.lanes || [], m = L.length, gap = 24, w = (1330 - (m - 1) * gap) / m;
     const lx = L.map((_, i) => 90 + i * (w + gap));
@@ -398,7 +398,7 @@
       c.tl.fromTo(e, { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: 'power3.out' }, t);
       if (s.autofocus !== false) focus(i, t - 0.05);
     });
-    // fichas: caos â†’ faixa â†’ trilha
+    // fichas: caos ê¢â â faixa ê¢â â trilha
     const chips = s.chips || [], cw = chips.map((ch) => Math.round(plain(ch.label).length * 11 + 40));
     const tot = cw.reduce((a, b) => a + b + 10, 0), sc = Math.min(1, 1330 / tot);
     let bx = 90;
@@ -424,7 +424,7 @@
     (s.focus || []).forEach((f) => focus(f.lane, f.at));
   };
 
-  // compare â€” antes/depois ou errado/certo, lado a lado
+  // compare ê¢â¬â antes/depois ou errado/certo, lado a lado
   V2.P.compare = function (box, s, c) {
     const Lx = [s.left || {}, s.right || {}];
     const f = Math.min(34, ...Lx.map((P) => fs((P.lines || []).map((l) => (typeof l === 'string' ? l : l.text)).join(' '), 34, 26, 40, 200)));
@@ -451,7 +451,7 @@
     if (s.verdict) { const v = h(box, 'div', 'c-verdict', `top:${top + H + 40}px`, rich(s.verdict.text)); c.rise(v, def(s.verdict.at, c.T1 - 1.5), 20); }
   };
 
-  // chat â€” conversa com bolhas (vocÃª / IA / nota), IA "digitando"
+  // chat ê¢â¬â conversa com bolhas (vocêÂª / IA / nota), IA "digitando"
   V2.P.chat = function (box, s, c) {
     const win = h(box, 'div', 'ch-win', '', `<div class="ch-bar">${esc(s.title || 'Chat')}</div><div style="position:absolute;left:0;top:62px;width:1080px;height:658px;overflow:hidden"><div class="ch-in" style="position:absolute;left:0;top:0;width:1080px"></div></div>`);
     c.tl.fromTo(win, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: 'power3.out' }, c.T0 + 0.05);
@@ -473,7 +473,7 @@
     });
   };
 
-  // terminal â€” comandos digitados e respostas
+  // terminal ê¢â¬â comandos digitados e respostas
   V2.P.terminal = function (box, s, c) {
     const win = h(box, 'div', 't-win', '', `<div class="t-bar"><i style="left:20px;background:#ff5f57"></i><i style="left:46px;background:#febc2e"></i><i style="left:72px;background:#28c840"></i><span>${esc(s.title || 'terminal')}</span></div><div style="position:absolute;left:0;top:52px;width:1210px;height:638px;overflow:hidden"><div class="t-in" style="position:absolute;left:0;top:0;width:1210px"></div></div>`);
     c.tl.fromTo(win, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power3.out' }, c.T0 + 0.05);
@@ -498,7 +498,7 @@
     });
   };
 
-  // filetree â€” pastas e arquivos aparecendo, com notas
+  // filetree ê¢â¬â pastas e arquivos aparecendo, com notas
   V2.P.filetree = function (box, s, c) {
     const win = h(box, 'div', 'f-win', '');
     c.tl.fromTo(win, { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.45, ease: 'power3.out' }, c.T0 + 0.05);
@@ -521,7 +521,7 @@
     });
   };
 
-  // counter â€” nÃºmeros grandes contando
+  // counter ê¢â¬â nêÂºmeros grandes contando
   V2.P.counter = function (box, s, c) {
     const it = s.items || [], n = it.length, T = times(it, c, 0.8), fz = [220, 160, 124][Math.min(2, n - 1)];
     it.forEach((x, i) => {
@@ -535,7 +535,7 @@
     });
   };
 
-  // steps â€” laboratÃ³rio passo a passo com trilho de progresso
+  // steps ê¢â¬â laboratêÂ³rio passo a passo com trilho de progresso
   V2.P.steps = function (box, s, c) {
     const S = s.steps || [], n = S.length, T = times(S, c, 1.5), w = (1330 - (n - 1) * 24) / n;
     if (s.goal) { const g = h(box, 'div', 'st-goal', '', rich(s.goal)); c.fade(g, c.T0 + 0.1); }
@@ -559,7 +559,7 @@
     });
   };
 
-  // quiz â€” pergunta, pausa para pensar, resposta
+  // quiz ê¢â¬â pergunta, pausa para pensar, resposta
   V2.P.quiz = function (box, s, c) {
     const ta = def(s.at, c.T0 + 0.2), tb = def(s.answer_at, ta + 4);
     const qf = fs(s.question, 38, 28, 60, 200), qh = lines(s.question, qf, 930) * qf * 1.3 + 80;
@@ -577,7 +577,7 @@
     if (s.note) { const nt = h(box, 'div', 'kw-s', `top:${200 + qh + 30 + lines(s.answer, af, 930) * af * 1.32 + 110}px;font-size:24px`, rich(s.note)); c.fade(nt, def(s.note_at, tb + 1.5)); }
   };
 
-  // timeline â€” eventos em sequÃªncia
+  // timeline ê¢â¬â eventos em sequêÂªncia
   V2.P.timeline = function (box, s, c) {
     const E = s.events || [], n = E.length, T = times(E, c, 0.9);
     h(box, 'div', 'tm-line'); const fill = h(box, 'div', 'tm-fill');
@@ -593,7 +593,7 @@
     });
   };
 
-  // flow â€” nÃ³s e setas (arquitetura, caminho de dados)
+  // flow ê¢â¬â nêÂ³s e setas (arquitetura, caminho de dados)
   V2.P.flow = function (box, s, c) {
     const N = s.nodes || [], pos = {}, T = times(N, c, 0.8);
     const svg = fullSvg(box);
@@ -621,7 +621,7 @@
     });
   };
 
-  // fields â€” documento/ficha sendo preenchido
+  // fields ê¢â¬â documento/ficha sendo preenchido
   V2.P.fields = function (box, s, c) {
     const F = s.fields || [], n = F.length, T = times(F, c, 1.0), sp = Math.min(118, 520 / Math.max(1, n));
     const H = Math.min(720, 120 + n * sp + (s.stamp ? 110 : 30)), top = Math.max(170, 530 - H / 2);
@@ -637,7 +637,7 @@
     if (s.stamp) { const sm = h(doc, 'div', 'fd-stamp', `top:${H - 86}px;left:auto;right:48px`, esc(s.stamp.text)); c.tl.fromTo(sm, { opacity: 0, scale: 2.4, rotation: 8 }, { opacity: 1, scale: 1, rotation: -8, duration: 0.4, ease: 'power4.in' }, def(s.stamp.at, c.T1 - 1.2)); }
   };
 
-  // keyword â€” palavra/nÃºmero de impacto
+  // keyword ê¢â¬â palavra/nêÂºmero de impacto
   V2.P.keyword = function (box, s, c) {
     const t = def(s.at, c.T0 + 0.1), f = s.size || Math.round(fs(s.text, 160, 70, 6, 36) * (c.S.reel ? 1.25 : 1));
     const k = h(box, 'div', 'kw-t', `top:${430 - f * 0.6}px;font-size:${f}px`, rich(s.text));
@@ -647,7 +647,7 @@
     if (s.sub) { const nl = lines(s.text, f, 1330); const sb = h(box, 'div', 'kw-s', `top:${430 - f * 0.6 + nl * f * 1.05 + 24}px`, rich(s.sub)); c.rise(sb, def(s.sub_at, t + 0.6), 20); }
   };
 
-  // hook (2.4) â€” abertura de reel: frase de 3â€“6 palavras (+ imagem opcional) JÃ VISÃVEL no frame 0.
+  // hook (2.4) ê¢â¬â abertura de reel: frase de 3ê¢â¬â6 palavras (+ imagem opcional) JêÂ VISêÂVEL no frame 0.
   // Campos: text (rich), kicker?, sub?, src? (imagem local, vira fundo com scrim), punch_at? (deixa p/ pulso)
   V2.P.hook = function (box, s, c) {
     const t = Math.max(0, def(s.at, 0)), still = t <= 0.05;
@@ -665,32 +665,32 @@
     if (hl) c.tl.fromTo(hl, { scale: 1 }, { scale: 1.08, duration: 0.18, yoyo: true, repeat: 1, ease: 'power2.out', transformOrigin: '50% 60%' }, def(s.punch_at, t + 0.6));
   };
 
-  // media (2.4) â€” PROVA REAL: print/foto local do produto com punch-in, Ken Burns atÃ© o foco e destaques.
-  // Campos: src (assets/media/â€¦), focus [fx,fy] 0â€“1, zoom [z0,z1], label? (rich), label_at?,
-  //         highlights [{x,y,w,h,at}] (0â€“1 na imagem) â€” caixa Ã¢mbar que aparece na deixa.
+  // media (2.4) ê¢â¬â PROVA REAL: print/foto local do produto com punch-in, Ken Burns atêÂ© o foco e destaques.
+  // Campos: src (assets/media/ê¢â¬Â¦), focus [fx,fy] 0ê¢â¬â1, zoom [z0,z1], label? (rich), label_at?,
+  //         highlights [{x,y,w,h,at}] (0ê¢â¬â1 na imagem) ê¢â¬â caixa êÂ¢mbar que aparece na deixa.
   V2.P.media = function (box, s, c) {
     const t = def(s.at, c.T0 + 0.05), Y = s.label ? 150 : 170;
     let X = 90, W = 1330, Hh = s.label ? 700 : 780;
-    // calm (2.7): moldura no formato da imagem â€” a ilustraÃ§Ã£o aparece INTEIRA no zoom 1 (nada cortado embaixo)
+    // calm (2.7): moldura no formato da imagem ê¢â¬â a ilustraêÂ§êÂ£o aparece INTEIRA no zoom 1 (nada cortado embaixo)
     if (s.calm && s.iw && s.ih) { const ar = s.iw / s.ih, w2 = Math.min(W, Hh * ar); X += (W - w2) / 2; Hh = w2 / ar; W = w2; }
     const fr = h(box, 'div', 'md-frame', `left:${X}px;top:${Y}px;width:${W}px;height:${Hh}px`);
-    // imagem e destaques no MESMO contÃªiner: o zoom move os dois juntos (o destaque fica na palavra certa)
+    // imagem e destaques no MESMO contêÂªiner: o zoom move os dois juntos (o destaque fica na palavra certa)
     const inn = h(fr, 'div', 'md-in', '');
     const im = h(inn, 'img', 'md-img', ''); im.src = s.src;
     let [fx, fy] = s.focus || [0.5, 0.5], [z0, z1] = s.zoom || (c.S.reel ? [1.35, 1.6] : [1.0, 1.12]);
     // zoom que CENTRALIZA o foco (fx, fy) na moldura, sem mostrar borda vazia (limites por eixo)
     const IH = W * (s.ih && s.iw ? s.ih / s.iw : Hh / W);
-    // escala mÃ­nima para a imagem cobrir a moldura inteira (imagem panorÃ¢mica nÃ£o deixa faixa vazia)
+    // escala mêÂ­nima para a imagem cobrir a moldura inteira (imagem panorêÂ¢mica nêÂ£o deixa faixa vazia)
     const zmin = Math.max(1, Hh / IH);
     z0 = Math.max(z0, zmin); z1 = Math.max(z1, zmin);
     const pos = (z, ax, ay) => { ax = ax == null ? fx : ax; ay = ay == null ? fy : ay; return { scale: z,
       x: Math.min(0, Math.max(W - W * z, W / 2 - ax * W * z)),
       y: Math.min(0, Math.max(Hh - IH * z, Hh / 2 - ay * IH * z)) }; };
     inn.style.transformOrigin = '0 0';
-    if (s.cont) c.tl.fromTo(fr, { opacity: 0 }, { opacity: 1, duration: 0.01, immediateRender: true }, t);  // set() nÃ£o esconde antes de t  // mesma imagem do shot anterior: sem entrada, a cÃ¢mera sÃ³ desliza
+    if (s.cont) c.tl.fromTo(fr, { opacity: 0 }, { opacity: 1, duration: 0.01, immediateRender: true }, t);  // set() nêÂ£o esconde antes de t  // mesma imagem do shot anterior: sem entrada, a cêÂ¢mera sêÂ³ desliza
     else if (s.calm) c.tl.fromTo(fr, { opacity: 0 }, { opacity: 1, duration: 0.7, ease: 'sine.inOut' }, t);
     else c.tl.fromTo(fr, { opacity: 0, scale: 1.12 }, { opacity: 1, scale: 1, duration: 0.35, ease: 'power3.out' }, t);
-    if (s.from) {  // parte de onde a cÃ¢mera do shot anterior parou e desliza devagar atÃ© o novo foco
+    if (s.from) {  // parte de onde a cêÂ¢mera do shot anterior parou e desliza devagar atêÂ© o novo foco
       const d = Math.min(2.2, Math.max(0.8, (c.T1 - t) * 0.45)), zf = Math.max(s.from.zoom, zmin);
       c.tl.fromTo(inn, pos(zf, s.from.focus[0], s.from.focus[1]), Object.assign(pos(z0), { duration: d, ease: 'sine.inOut' }), t);
       c.tl.to(inn, Object.assign(pos(z1), { duration: Math.max(0.5, c.T1 - t - d), ease: 'none' }), t + d);
@@ -702,7 +702,7 @@
     if (s.label) { const lb = h(box, 'div', 'md-lb', `top:${Y + Hh + 22}px`, rich(s.label)); c.rise(lb, def(s.label_at, t + 0.4), 16); }
   };
 
-  // module_intro â€” abertura cARCKHÉtogrÃ¡fica de mÃ³dulo
+  // module_intro ê¢â¬â abertura cARCKHêtogrêÂ¡fica de mêÂ³dulo
   V2.P.module_intro = function (box, s, c) {
     const t = def(s.at, c.T0 + 0.05);
     const nb = h(box, 'div', 'mi-n', '', String(s.n).padStart(2, '0'));
@@ -721,7 +721,7 @@
     });
   };
 
-  // svg â€” diagrama da fonte animado (fallback para cenas "diagram")
+  // svg ê¢â¬â diagrama da fonte animado (fallback para cenas "diagram")
   V2.P.svg = function (box, s, c) {
     const w = h(box, 'div', 'sv-wrap', '', s.svg || '');
     const el = w.querySelector('svg'); if (!el) return;

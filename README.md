@@ -6,62 +6,62 @@
 </div>
 
 
-[![contaviral â€” radar contÃ¡bil](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+[![contaviral ê¢â¬â radar contêÂ¡bil](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-## O que Ã©
+## O que êÂ©
 
-O contaviral faz, sozinho, vÃ­deos curtos (9:16) com o resumo do que os 10 maiores canais de contabilidade e tributos do YouTube disseram: novas leis e portarias, Reforma TributÃ¡ria (IBS, CBS, Imposto Seletivo) e o impacto nas empresas, MEI e Simples Nacional, imposto de renda, obrigaÃ§Ãµes fiscais (SPED, notas), IA nos escritÃ³rios e oportunidades para contadores. Ele assiste aos vÃ­deos por transcriÃ§Ã£o, separa os nÃºmeros e os fatos com a fonte de cada um e monta um vÃ­deo com nÃºmeros grandes, carimbos (MUDOU A REGRA, PROPOSTA, PRAZO, ALERTA) e o Nei comentando (avatar). Proposta Ã© tratada como proposta, polÃ­tica nÃ£o tem lado e nada vira conselho: nÃ£o substitui orientaÃ§Ã£o de um contador. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen. Ã‰ irmÃ£o do [futviral](https://github.com/linnoff88-dev/futviral), do [advviral](https://github.com/linnoff88-dev/advviral), do [saudeviral](https://github.com/linnoff88-dev/saudeviral) e do [finviral](https://github.com/linnoff88-dev/finviral) (mesmo motor, outro tema).
+O contaviral faz, sozinho, vêÂ­deos curtos (9:16) com o resumo do que os 10 maiores canais de contabilidade e tributos do YouTube disseram: novas leis e portarias, Reforma TributêÂ¡ria (IBS, CBS, Imposto Seletivo) e o impacto nas empresas, MEI e Simples Nacional, imposto de renda, obrigaêÂ§êÂµes fiscais (SPED, notas), IA nos escritêÂ³rios e oportunidades para contadores. Ele assiste aos vêÂ­deos por transcriêÂ§êÂ£o, separa os nêÂºmeros e os fatos com a fonte de cada um e monta um vêÂ­deo com nêÂºmeros grandes, carimbos (MUDOU A REGRA, PROPOSTA, PRAZO, ALERTA) e o Nei comentando (avatar). Proposta êÂ© tratada como proposta, polêÂ­tica nêÂ£o tem lado e nada vira conselho: nêÂ£o substitui orientaêÂ§êÂ£o de um contador. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen. êâ° irmêÂ£o do [futviral](https://github.com/linnoff88-dev/futviral), do [advviral](https://github.com/linnoff88-dev/advviral), do [saudeviral](https://github.com/linnoff88-dev/saudeviral) e do [finviral](https://github.com/linnoff88-dev/finviral) (mesmo motor, outro tema).
 
-## ðŸ“– Guia de uso
+## ê°Å¸ââ Guia de uso
 
 Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ## Os 10 canais
 
-Escolhidos em 27/10/2026 por mediÃ§Ã£o prÃ³pria (yt-dlp, mediana de views dos Ãºltimos 15 vÃ­deos, canal ativo e falado), a partir da lista do Nei. Detalhes em [`pesquisa/canais.md`](pesquisa/canais.md); lista viva em `canais.json`.
+Escolhidos em 27/10/2026 por mediêÂ§êÂ£o prêÂ³pria (yt-dlp, mediana de views dos êÂºltimos 15 vêÂ­deos, canal ativo e falado), a partir da lista do Nei. Detalhes em [`pesquisa/canais.md`](pesquisa/canais.md); lista viva em `canais.json`.
 
-Central do Microempreendedor Â· Sua Contadora Â· FlÃ¡via Holanda Gaeta Â· Gerando Empreendedores Â· Tenha Renda Â· Econet Editora Â· Receita Federal Â· Contabilidade Facilitada Â· Fellipe Guerra Â· Paulo Henrique PÃªgas (IPECRJ TV).
+Central do Microempreendedor êÂ· Sua Contadora êÂ· FlêÂ¡via Holanda Gaeta êÂ· Gerando Empreendedores êÂ· Tenha Renda êÂ· Econet Editora êÂ· Receita Federal êÂ· Contabilidade Facilitada êÂ· Fellipe Guerra êÂ· Paulo Henrique PêÂªgas (IPECRJ TV).
 
-## O processo, do inÃ­cio ao fim
+## O processo, do inêÂ­cio ao fim
 
 | # | Passo | Comando | Quem faz |
 |---|---|---|---|
-| 1 | Lista os vÃ­deos dos canais do perÃ­odo (sÃ³ metadados) | `coleta/listar.py` (chamado pelo `auto/rodar.sh`) | âš™ï¸ script |
-| 2 | Escolhe 1 vÃ­deo por canal (o mais visto), sem repetir vÃ­deo jÃ¡ usado | `auto/rodar.sh` + `auto/usados.py` | âš™ï¸ script |
-| 3 | Pega a legenda do YouTube; se nÃ£o houver, baixa o Ã¡udio e transcreve local (ARCKHÉvox, Whisper large-v3) | `coleta/transcrever.sh` + `coleta/legenda_yt.py` | âš™ï¸ script |
-| 4 | Escreve `base.md` (fato + trecho literal), `roteiro.json` e `legenda.txt` | `claude -p` com `auto/roteiro.md` | ðŸ¤– `claude -p` |
-| 5 | Confere trechos, nÃºmeros por extenso, 5+ assuntos e o aviso "NÃ£o substitui orientaÃ§Ã£o de um contador"; 1 correÃ§Ã£o | `auto/checar.py` | âš™ï¸ script |
-| 6 | Avatar do Nei no estÃºdio HeyGen (assinatura); se falhar, foto + voz do Nei | `motor/avatar_heygen.sh` / `motor/narrar.py` | âš™ï¸ script |
-| 7 | Renderiza o vÃ­deo (palco.html quadro a quadro) e compÃµe o avatar | `motor/gerar_cena.py` + `motor/compor_avatar.sh` | âš™ï¸ script |
-| 8 | GeraÃ§Ã£o Ã s 10h: o vÃ­deo vai ao bot como prÃ©via. A partir das 12h o Radar Viral publica no YouTube **Radar Viral (lives24)** e manda o link ao bot (`touch <ediÃ§Ã£o>/SEGURAR` segura) | `auto/publicar.sh` + `auto/publicar-pendente.sh` (yt-pubx) | âš™ï¸ timer 10:00 / 13:00 |
-| 9 | SÃ¡b/dom: longo 16:9 "A semana explicada" | `auto/roteiro-longo.md` â†’ `auto/longo.sh` | ðŸ¤– + âš™ï¸ |
-| 10 | Aprovar o formato, incluir/tirar canais, ligar a agenda | `canais.json`, `systemd/` | ðŸ§  sessÃ£o com o Nei |
+| 1 | Lista os vêÂ­deos dos canais do perêÂ­odo (sêÂ³ metadados) | `coleta/listar.py` (chamado pelo `auto/rodar.sh`) | ê¢Å¡â¢ê¯Â¸Â script |
+| 2 | Escolhe 1 vêÂ­deo por canal (o mais visto), sem repetir vêÂ­deo jêÂ¡ usado | `auto/rodar.sh` + `auto/usados.py` | ê¢Å¡â¢ê¯Â¸Â script |
+| 3 | Pega a legenda do YouTube; se nêÂ£o houver, baixa o êÂ¡udio e transcreve local (ARCKHêvox, Whisper large-v3) | `coleta/transcrever.sh` + `coleta/legenda_yt.py` | ê¢Å¡â¢ê¯Â¸Â script |
+| 4 | Escreve `base.md` (fato + trecho literal), `roteiro.json` e `legenda.txt` | `claude -p` com `auto/roteiro.md` | ê°Å¸Â¤â `claude -p` |
+| 5 | Confere trechos, nêÂºmeros por extenso, 5+ assuntos e o aviso "NêÂ£o substitui orientaêÂ§êÂ£o de um contador"; 1 correêÂ§êÂ£o | `auto/checar.py` | ê¢Å¡â¢ê¯Â¸Â script |
+| 6 | Avatar do Nei no estêÂºdio HeyGen (assinatura); se falhar, foto + voz do Nei | `motor/avatar_heygen.sh` / `motor/narrar.py` | ê¢Å¡â¢ê¯Â¸Â script |
+| 7 | Renderiza o vêÂ­deo (palco.html quadro a quadro) e compêÂµe o avatar | `motor/gerar_cena.py` + `motor/compor_avatar.sh` | ê¢Å¡â¢ê¯Â¸Â script |
+| 8 | GeraêÂ§êÂ£o êÂ s 10h: o vêÂ­deo vai ao bot como prêÂ©via. A partir das 12h o Radar Viral publica no YouTube **Radar Viral (lives24)** e manda o link ao bot (`touch <ediêÂ§êÂ£o>/SEGURAR` segura) | `auto/publicar.sh` + `auto/publicar-pendente.sh` (yt-pubx) | ê¢Å¡â¢ê¯Â¸Â timer 10:00 / 13:00 |
+| 9 | SêÂ¡b/dom: longo 16:9 "A semana explicada" | `auto/roteiro-longo.md` ê¢â â `auto/longo.sh` | ê°Å¸Â¤â + ê¢Å¡â¢ê¯Â¸Â |
+| 10 | Aprovar o formato, incluir/tirar canais, ligar a agenda | `canais.json`, `systemd/` | ê°Å¸Â§Â  sessêÂ£o com o Nei |
 
-Desde 09/11/2026 os passos pesados (Whisper, retempo, voz local, render e encode) passam pela vaga da mÃ¡quina (`motor/vaga.sh` â†’ `~/projetos/wifi/scripts/fila-vaga`; saÃ­da 75 = mÃ¡quina ocupada, avisa e nÃ£o usa a pauta) e cada rodada grava inÃ­cio e fim no placar (`~/projetos/wifi/scripts/rodada hoje`).
+Desde 09/11/2026 os passos pesados (Whisper, retempo, voz local, render e encode) passam pela vaga da mêÂ¡quina (`motor/vaga.sh` ê¢â â `~/projetos/wifi/scripts/fila-vaga`; saêÂ­da 75 = mêÂ¡quina ocupada, avisa e nêÂ£o usa a pauta) e cada rodada grava inêÂ­cio e fim no placar (`~/projetos/wifi/scripts/rodada hoje`).
 
-Rodada Ã  mÃ£o (sempre por `systemd-run --user`, com `PATH` incluindo `~/.npm-global/bin` e `DISPLAY=:99`, como em `systemd/*.service`):
+Rodada êÂ  mêÂ£o (sempre por `systemd-run --user`, com `PATH` incluindo `~/.npm-global/bin` e `DISPLAY=:99`, como em `systemd/*.service`):
 
 ```bash
 auto/rodar.sh diario 2026-10-27                   # rodada completa (avatar + lives24 + bot)
-SEM_AVATAR=1 auto/rodar.sh diario 2026-10-27      # versÃ£o com foto, sÃ³ para o bot (nÃ£o marca usados)
-REUSAR_ROTEIRO=1 auto/rodar.sh diario 2026-10-27  # refaz avatar/vÃ­deo/publicaÃ§Ã£o com o roteiro jÃ¡ aprovado
+SEM_AVATAR=1 auto/rodar.sh diario 2026-10-27      # versêÂ£o com foto, sêÂ³ para o bot (nêÂ£o marca usados)
+REUSAR_ROTEIRO=1 auto/rodar.sh diario 2026-10-27  # refaz avatar/vêÂ­deo/publicaêÂ§êÂ£o com o roteiro jêÂ¡ aprovado
 ```
 
-Agenda (`systemd/contaviral-*.timer`): geraÃ§Ã£o Ã s 10:00 (diÃ¡rio segâ€“sex, semanal no sÃ¡bado, domingo no domingo) e publicaÃ§Ã£o pelo Radar Viral a partir das 12:00. Instalar: `cp systemd/contaviral-* ~/.config/systemd/user/ && systemctl --user daemon-reload && systemctl --user enable --now contaviral-diario.timer contaviral-semanal.timer contaviral-domingo.timer contaviral-publicar.timer`.
+Agenda (`systemd/contaviral-*.timer`): geraêÂ§êÂ£o êÂ s 10:00 (diêÂ¡rio segê¢â¬âsex, semanal no sêÂ¡bado, domingo no domingo) e publicaêÂ§êÂ£o pelo Radar Viral a partir das 12:00. Instalar: `cp systemd/contaviral-* ~/.config/systemd/user/ && systemctl --user daemon-reload && systemctl --user enable --now contaviral-diario.timer contaviral-semanal.timer contaviral-domingo.timer contaviral-publicar.timer`.
 
-## Regras de cada vÃ­deo
+## Regras de cada vêÂ­deo
 
-- Todo fato tem a fonte (canal, data, tÃ­tulo) na tela e um trecho literal da transcriÃ§Ã£o no `base.md`.
-- Tudo atribuÃ­do a quem disse; nada de "faÃ§a X" para o seu caso: cada caso Ã© um caso, fale com o seu contador.
-- Lei, instruÃ§Ã£o normativa, portaria, alÃ­quota, prazo e valor sÃ³ como estÃ£o na fala do influenciador.
-- Proposta, projeto ou regulamentaÃ§Ã£o pendente nÃ£o Ã© regra em vigor (carimbo PROPOSTA).
-- PolÃ­tica sem lado; propaganda do influenciador (curso, mentoria, escritÃ³rio) nÃ£o entra; "pague menos imposto" nÃ£o vira manchete.
-- Fala no tom do Nei, tratando por "vocÃª", com nÃºmeros por extenso. Fim: pergunta para comentar e CTA do ARCKHÉ AI.
-- HeyGen sÃ³ pelo estÃºdio da assinatura. A oferta de troca de plano Ã© sempre recusada.
+- Todo fato tem a fonte (canal, data, têÂ­tulo) na tela e um trecho literal da transcriêÂ§êÂ£o no `base.md`.
+- Tudo atribuêÂ­do a quem disse; nada de "faêÂ§a X" para o seu caso: cada caso êÂ© um caso, fale com o seu contador.
+- Lei, instruêÂ§êÂ£o normativa, portaria, alêÂ­quota, prazo e valor sêÂ³ como estêÂ£o na fala do influenciador.
+- Proposta, projeto ou regulamentaêÂ§êÂ£o pendente nêÂ£o êÂ© regra em vigor (carimbo PROPOSTA).
+- PolêÂ­tica sem lado; propaganda do influenciador (curso, mentoria, escritêÂ³rio) nêÂ£o entra; "pague menos imposto" nêÂ£o vira manchete.
+- Fala no tom do Nei, tratando por "vocêÂª", com nêÂºmeros por extenso. Fim: pergunta para comentar e CTA do ARCKHê AI.
+- HeyGen sêÂ³ pelo estêÂºdio da assinatura. A oferta de troca de plano êÂ© sempre recusada.
 
-## LicenÃ§a
+## LicenêÂ§a
 
 MIT.
 
