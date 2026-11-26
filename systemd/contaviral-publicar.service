@@ -1,5 +1,5 @@
 [Unit]
-Description=contaviral — publica no lives2 (INEMA TIA) o que a geração das 10h deixou pronto
+Description=contaviral — publica no lives2 (ARCKHÉ TIA) o que a geração das 10h deixou pronto
 After=network-online.target
 
 [Service]

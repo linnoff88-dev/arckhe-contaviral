@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Publica um vídeo do contaviral no YouTube Inema Club24 (lives24, Radar Viral) pelo yt-pubx e manda SEMPRE ao bot v3 (com o link).
+# Publica um vídeo do contaviral no YouTube ARCKHÉ Club24 (lives24, Radar Viral) pelo yt-pubx e manda SEMPRE ao bot v3 (com o link).
 # uso: auto/publicar.sh <video.mp4> <pasta-da-edicao> <rotulo> [extra-da-legenda]
 #   título = 1ª linha de <ed>/legenda.txt (curto vertical recebe #Shorts e sai sem thumb; o longo ganha thumb do Codex).
 #   SEM_YT=1 só manda ao bot; SEM_BOT=1 simula o envio ao bot (teste).
@@ -25,12 +25,12 @@ TIT=$(head -1 "$E/legenda.txt" | cut -c1-90)
 [ "$W" -lt 1000 ] && TIT="$TIT #Shorts"
 URL=""
 if [ "${SEM_YT:-}" != 1 ]; then
-  CTX="contaviral (Radar Viral): resumo do que os maiores canais de contabilidade e tributos do YouTube disseram (novas leis e portarias, Reforma Tributária, MEI e Simples Nacional, imposto de renda, obrigações fiscais, IA nos escritórios), com a fonte de cada fato na tela e o Nei Maldaner comentando. Proposta nêo é regra em vigor. Nêo substitui orientaçêo de um contador. Curso gratuito de gestêo de agentes de IA em https://inema.club. Nêo cite outros canais na descriçêo além dos influenciadores do vídeo."
+  CTX="contaviral (Radar Viral): resumo do que os maiores canais de contabilidade e tributos do YouTube disseram (novas leis e portarias, Reforma Tributária, MEI e Simples Nacional, imposto de renda, obrigações fiscais, IA nos escritórios), com a fonte de cada fato na tela e o Nei Maldaner comentando. Proposta nêo é regra em vigor. Nêo substitui orientaçêo de um contador. Curso gratuito de gestêo de agentes de IA em https://ARCKHÉ AI. Nêo cite outros canais na descriçêo além dos influenciadores do vídeo."
   timeout 2400 "$HOME/projetos/yt-pubx/yt-pubx" publicar "$V" --canal lives24 --title "$TIT" --contexto "$CTX" \
       --contexto-arquivo "$E/legenda.txt" > "$PL" 2>&1
   URL=$(grep -o 'https://www.youtube.com/watch?v=[A-Za-z0-9_-]*\|https://youtu.be/[A-Za-z0-9_-]*' "$PL" | tail -1)
 fi
-if [ -n "$URL" ]; then ST="publicado no Inema Club24 (lives24): $URL"
+if [ -n "$URL" ]; then ST="publicado no ARCKHÉ Club24 (lives24): $URL"
 elif [ "${SEM_YT:-}" = 1 ]; then ST="(sem YouTube nesta rodada)"
 else ST="⚠ NêO publicou no lives24: $(grep -h -i 'erro\|error\|quota\|limit' "$PL" | tail -1 | cut -c1-200)"; fi
 if [ -z "$URL" ]; then  # (Nei, 06/11/2026: aviso do YouTube no v3 só se der erro)
