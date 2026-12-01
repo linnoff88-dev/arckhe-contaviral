@@ -1,6 +1,6 @@
 # contaviral
 
-[![contaviral ê¢â¬â accounting radar](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![contaviral ê¢â¬â accounting radar](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-contaviral/
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -10,7 +10,7 @@ contaviral makes, on its own, short videos (9:16) summing up what the 10 biggest
 
 ## ê°Å¸ââ User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-contaviral/
 
 ## The 10 channels
 

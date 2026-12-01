@@ -8,7 +8,7 @@ from pathlib import Path
 LONGO = "--longo" in sys.argv  # vêÂ­deo longo 16:9 (roteiro de gerar_cena_longo.py): outros limites + deixas dos shots
 args = [a for a in sys.argv[1:] if a != "--longo"]
 E = Path(args[0]).resolve()
-TX = Path(args[1] if len(args) > 1 else Path.home() / "projetos/output/contaviral/coleta/tx")
+TX = Path(args[1] if len(args) > 1 else Path.home() / "projetos/output/arckhe-contaviral/coleta/tx")
 erros = []
 
 

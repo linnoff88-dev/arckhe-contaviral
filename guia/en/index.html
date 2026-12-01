@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>contaviral ê¢â¬â YouTube's accounting radar in 3 minutes</title>
 <meta name="description" content="contaviral: a system that transcribes the videos of the 10 biggest accounting and tax channels on YouTube and builds, on its own, a 9:16 video with the facts, the source on screen and Nei commenting. A proposal is a proposal and nothing becomes advice: it does not replace guidance from an accountant.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-contaviral/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-contaviral/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-contaviral/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -119,7 +120,7 @@
     <a class="sec" href="#regras">Rules</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/contaviral" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-contaviral" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -132,10 +133,10 @@
       <p class="lead">The 10 biggest accounting and tax channels on YouTube (Brazil's Tax Reform, MEI, Simples, new rules and tax obligations), transcribed, checked and summed up in a video with the source on screen and Nei commenting.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/contaviral" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-contaviral" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="ACCOUNTING RADAR banner: what the 10 biggest accounting channels on YouTube said, in 9:16"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="ACCOUNTING RADAR banner: what the 10 biggest accounting channels on YouTube said, in 9:16"></figure>
   </div>
 </header>
 
@@ -148,7 +149,7 @@
   <span class="chip">What it is</span>
   <h2>An accounting radar that builds itself</h2>
   <p class="sub">contaviral reads what the channels published, checks every fact against the transcript and publishes a finished video. The video reports what each channel said, always with the source, without giving anyone advice.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="contaviral flow: collection, transcription, script, check, avatar and publishing" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="contaviral flow: collection, transcription, script, check, avatar and publishing" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>ê°Å¸âÅ½ Only facts with a source</h3><p>Every fact or number must be in the transcript, with the literal excerpt. Channel, date and title appear on screen. Laws, ordinances, tax rates, deadlines and amounts only go in as the channel said them.</p></div>
     <div class="card"><h3>ê°Å¸âÅ A proposal is not a rule</h3><p>A bill, proposal or pending regulation appears as PROPOSTA (proposal), never as a rule in force. Everything is attributed to whoever said it; no "do this" for your case: every case is different, talk to your accountant.</p></div>
@@ -191,7 +192,7 @@
 <section id="canais"><div class="wrap">
   <span class="chip">The 10 channels</span>
   <h2>Who contaviral follows</h2>
-  <p class="sub">Chosen on 10/27/2026 from Nei's list, by our own measurement (yt-dlp, median views of the last 15 videos, active channel with spoken content). Inactive channels, civil-service exam channels, political channels and channels selling "pay less tax" were left out. Details in <a href="https://github.com/linnoff88-dev/contaviral/blob/main/pesquisa/canais.md" target="_blank" rel="noopener"><code>pesquisa/canais.md</code></a> (in Portuguese).</p>
+  <p class="sub">Chosen on 10/27/2026 from Nei's list, by our own measurement (yt-dlp, median views of the last 15 videos, active channel with spoken content). Inactive channels, civil-service exam channels, political channels and channels selling "pay less tax" were left out. Details in <a href="https://github.com/linnoff88-dev/arckhe-contaviral/blob/main/pesquisa/canais.md" target="_blank" rel="noopener"><code>pesquisa/canais.md</code></a> (in Portuguese).</p>
   <div class="grid g3">
     <div class="card"><h3>ê°Å¸ÂÂª MEI and Simples</h3><p>Central do Microempreendedor, Sua Contadora, Gerando Empreendedores and Tenha Renda: the MEI revenue limit, deadlines, Simples Nacional and what the Receita (Brazil's federal tax authority) is changing.</p></div>
     <div class="card"><h3>ê°Å¸Ââºê¯Â¸Â Tax Reform</h3><p>FlêÂ¡via Holanda Gaeta (tax theses and IBS/CBS), Professor Fellipe Guerra (the Reform and Simples) and Paulo Henrique PêÂªgas (the "3MIN com PêÂªgas" series, on the IPECRJ TV channel).</p></div>
@@ -221,11 +222,11 @@
     <h3>Download the project and its siblings</h3>
     <p>contaviral lives in <code>~/projetos/contaviral</code> and uses public ARCKHê projects next to it. It also needs <code>yt-dlp</code>, <code>ffmpeg</code>, <code>node</code> and <code>claude</code> logged in with the subscription.</p>
     <pre><span class="k">cd</span> ~/projetos
-<span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/contaviral</span>
+<span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-contaviral</span>
 <span class="k">for</span> r <span class="k">in</span> ARCKHêvox yt-pubx cardshorts explicavideos refazvideo eventosextremospub; <span class="k">do</span>
   <span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/$r</span>
 <span class="k">done</span>
-<span class="k">cd</span> ~/projetos/contaviral/motor &amp;&amp; <span class="k">npm install</span> playwright &amp;&amp; <span class="k">npx playwright install</span> chromium   <span class="c"># render: Playwright + Chromium (the motor/node_modules link is not in the clone)</span></pre>
+<span class="k">cd</span> ~/projetos/arckhe-contaviral/motor &amp;&amp; <span class="k">npm install</span> playwright &amp;&amp; <span class="k">npx playwright install</span> chromium   <span class="c"># render: Playwright + Chromium (the motor/node_modules link is not in the clone)</span></pre>
     <p>Each sibling has its own README with the setup: the channel credentials in <a href="https://github.com/linnoff88-dev/yt-pubx" target="_blank" rel="noopener">yt-pubx</a>, the Telegram bot in <a href="https://github.com/linnoff88-dev/refazvideo" target="_blank" rel="noopener">refazvideo</a>, the HeyGen studio profile and the virtual screen in <a href="https://github.com/linnoff88-dev/explicavideos" target="_blank" rel="noopener">explicavideos</a>, transcription in <a href="https://github.com/linnoff88-dev/ARCKHêvox" target="_blank" rel="noopener">ARCKHêvox</a> and the voice in <a href="https://github.com/linnoff88-dev/cardshorts" target="_blank" rel="noopener">cardshorts</a>. The test in step 3 already needs ARCKHêvox, cardshorts and refazvideo; publishing needs all of them. For the photo test, cardshorts must be installed with the <code>nei</code> voice (Chatterbox, on the GPU), as in its README.</p>
   </div></div>
   <div class="step"><div class="b">2</div><div>
@@ -249,7 +250,7 @@
 <span class="k">REUSAR_ROTEIRO=1 auto/rodar.sh</span> diario 2026-10-27  <span class="c"># redo avatar/video/publishing with the script already approved</span>
 <span class="k">VALIDAR=1 auto/rodar.sh</span> diario 2026-10-27        <span class="c"># test edition (-validacao folder), never goes to YouTube</span>
 <span class="c"># same thing, without depending on an open terminal:</span>
-<span class="k">systemd-run</span> --user --unit contaviral-mao --setenv=PATH=$HOME/.local/bin:$HOME/.npm-global/bin:/usr/local/bin:/usr/bin:/bin --setenv=DISPLAY=:99 /bin/bash ~/projetos/contaviral/auto/rodar.sh diario 2026-10-27</pre>
+<span class="k">systemd-run</span> --user --unit contaviral-mao --setenv=PATH=$HOME/.local/bin:$HOME/.npm-global/bin:/usr/local/bin:/usr/bin:/bin --setenv=DISPLAY=:99 /bin/bash ~/projetos/arckhe-contaviral/auto/rodar.sh diario 2026-10-27</pre>
     <p class="sub" style="margin-top:10px">A manual run publishes to lives2 right away, right after the avatar. Only the schedule (timers) waits for 13:00. Avatar (Nei's HeyGen studio), the ARCKHê TIA channel and the bot are the owner's accounts: if you clone it, use your own accounts, set up in the sibling projects.</p>
   </div></div>
   <div class="step"><div class="b">5</div><div>
@@ -289,7 +290,7 @@
   <div class="wrap">
     <div class="pill">yt-dlp + Whisper</div><div class="pill">Claude Code</div><div class="pill">Playwright + ffmpeg</div><div class="pill">HeyGen (studio)</div>
     <p style="margin-top:18px">contaviral êÂ· does not replace guidance from an accountant êÂ· quoted content belongs to the original channels êÂ· MIT license êÂ·
-      <a href="https://github.com/linnoff88-dev/contaviral">linnoff88-dev/contaviral</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-contaviral">linnoff88-dev/contaviral</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>
