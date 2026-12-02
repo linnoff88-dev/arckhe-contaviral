@@ -19,5 +19,5 @@ When I correct you, or you catch yourself making a mistake: before continuing, a
 
 ## Lessons
 
-- (Herdadas do futviral/advviral/finviral, mesmo motor.) Tratar por "vocêÂª"; CTA sêÂ³ ARCKHê AI; nêÂºmeros por extenso na fala; êÂ¢ncora `em` em palavra comum; citaêÂ§êÂ£o literal do transcript; cadeia longa por `systemd-run --user`; nêÂ£o editar .sh com rodada em execuêÂ§êÂ£o (editar cêÂ³pia e trocar com `mv`); voz do HeyGen mixada a -14 LUFS.
+- (Herdadas do futviral/advviral/finviral, mesmo motor.) Tratar por "vocêÂª"; CTA sêÂ³ ARCKHÉ AI; nêÂºmeros por extenso na fala; êÂ¢ncora `em` em palavra comum; citaêÂ§êÂ£o literal do transcript; cadeia longa por `systemd-run --user`; nêÂ£o editar .sh com rodada em execuêÂ§êÂ£o (editar cêÂ³pia e trocar com `mv`); voz do HeyGen mixada a -14 LUFS.
 - Sigla falada no roteiro ("cêÂª bêÂª êÂ©sse") precisa de equivalêÂªncia nos dois lugares: `motor/narrar.py` (`_SIGLAS`, conferêÂªncia da voz contra o Whisper) e `motor/gerar_cena.py` (`TELA`, legenda escrita). Sigla nova no roteiro ê¢â â acrescentar nos dois. (27/10/2026)

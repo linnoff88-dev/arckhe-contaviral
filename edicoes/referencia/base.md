@@ -2,7 +2,7 @@
 
 Ranking: Anbima FInfluence, 10êÂª ediêÂ§êÂ£o (2êÂº semestre de 2025): Bruno Perini (1êÂº), Economista Sincero (2êÂº), Ricardo Amorim (3êÂº); O Primo Rico e Hermann Greb / Os Economistas no top 10 (ordem do 4êÂº em diante nêÂ£o confirmada).
 
-TranscriêÂ§êÂµes locais (ARCKHêvox, Whisper large-v3): `~/projetos/output/finviral/coleta/tx/<id>/transcript.txt`. Lista da semana: `coleta/semana.tsv`.
+TranscriêÂ§êÂµes locais (ARCKHÉvox, Whisper large-v3): `~/projetos/output/finviral/coleta/tx/<id>/transcript.txt`. Lista da semana: `coleta/semana.tsv`.
 
 | NêÂºmero usado | Quem disse | VêÂ­deo | Data | Trecho da transcriêÂ§êÂ£o |
 |---|---|---|---|---|

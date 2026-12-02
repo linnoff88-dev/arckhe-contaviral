@@ -24,7 +24,7 @@ Central do Microempreendedor êÂ· Sua Contadora êÂ· FlêÂ¡via Holan
 |---|---|---|---|
 | 1 | Lista los videos de los canales del perêÂ­odo (solo metadatos) | `coleta/listar.py` (llamado por `auto/rodar.sh`) | ê¢Å¡â¢ê¯Â¸Â script |
 | 2 | Elige 1 video por canal (el mêÂ¡s visto), sin repetir videos ya usados | `auto/rodar.sh` + `auto/usados.py` | ê¢Å¡â¢ê¯Â¸Â script |
-| 3 | Toma el subtêÂ­tulo de YouTube; si no lo hay, descarga el audio y lo transcribe localmente (ARCKHêvox, Whisper large-v3) | `coleta/transcrever.sh` + `coleta/legenda_yt.py` | ê¢Å¡â¢ê¯Â¸Â script |
+| 3 | Toma el subtêÂ­tulo de YouTube; si no lo hay, descarga el audio y lo transcribe localmente (ARCKHÉvox, Whisper large-v3) | `coleta/transcrever.sh` + `coleta/legenda_yt.py` | ê¢Å¡â¢ê¯Â¸Â script |
 | 4 | Escribe `base.md` (hecho + fragmento literal), `roteiro.json` y `legenda.txt` | `claude -p` con `auto/roteiro.md` | ê°Å¸Â¤â `claude -p` |
 | 5 | Verifica fragmentos, nêÂºmeros escritos en letras, 5+ temas y el aviso "No sustituye la orientaciêÂ³n de un contador"; 1 correcciêÂ³n | `auto/checar.py` | ê¢Å¡â¢ê¯Â¸Â script |
 | 6 | Avatar de Nei en el estudio HeyGen (suscripciêÂ³n); si falla, foto + voz de Nei | `motor/avatar_heygen.sh` / `motor/narrar.py` | ê¢Å¡â¢ê¯Â¸Â script |
@@ -50,7 +50,7 @@ Agenda (`systemd/contaviral-*.timer`): generaciêÂ³n a las 10:00 (diario lun
 - Ley, instrucciêÂ³n normativa, ordenanza, alêÂ­cuota, plazo y valor solo tal como estêÂ¡n en el habla del influencer.
 - Una propuesta, un proyecto o una reglamentaciêÂ³n pendiente no es una regla vigente (sello PROPOSTA, propuesta).
 - PolêÂ­tica sin bando; la publicidad del influencer (curso, mentorêÂ­a, despacho) no entra; "paga menos impuestos" no se convierte en titular.
-- Habla en el tono de Nei, directo al espectador, con los nêÂºmeros escritos en letras. Al final: pregunta para comentar y CTA de ARCKHê AI.
+- Habla en el tono de Nei, directo al espectador, con los nêÂºmeros escritos en letras. Al final: pregunta para comentar y CTA de ARCKHÉ AI.
 - HeyGen solo por el estudio de la suscripciêÂ³n. La oferta de cambio de plan siempre se rechaza.
 
 ## Licencia

@@ -61,9 +61,9 @@ Um script confere cada trecho; se algum nêÂ£o estiver no transcript, o vê�
 - Resumo em `bullets` (um item por capêÂ­tulo).
 - Gancho de comentêÂ¡rio: pergunta sobre o tema ("E vocêÂª? ê¢â¬Â¦ Comente aqui."), com `fonte` "<b>NêÂ£o substitui orientaêÂ§êÂ£o
   de um contador.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
-- êÅ¡ltima fala: CTA ê¢â¬â ponte curta do tema para a IA + "Se prepare pra gestêÂ£o de agentes de IA com o curso gratuito do ARCKHê
-  ponto club." O CTA êÂ© SEMPRE sêÂ³ o ARCKHê AI: nêÂ£o citar canal do YouTube, "inscreva-se" nem outro destino. Shots: `{"type":"media","src":"img/cta.jpg","calm":true,"label":"**ARCKHê AI** êÂ· gestêÂ£o de agentes de IA"}`
-  e `keyword` "ARCKHê AI".
+- êÅ¡ltima fala: CTA ê¢â¬â ponte curta do tema para a IA + "Se prepare pra gestêÂ£o de agentes de IA com o curso gratuito do ARCKHÉ
+  ponto club." O CTA êÂ© SEMPRE sêÂ³ o ARCKHÉ AI: nêÂ£o citar canal do YouTube, "inscreva-se" nem outro destino. Shots: `{"type":"media","src":"img/cta.jpg","calm":true,"label":"**ARCKHÉ AI** êÂ· gestêÂ£o de agentes de IA"}`
+  e `keyword` "ARCKHÉ AI".
 
 **Shots ê¢â¬â regras:**
 - `at` e todo `*_at` = DEIXA: trecho literal de 1 a 4 palavras da PRêâPRIA fala, sêÂ³ palavras comuns ê¢â¬â nunca nêÂºmero,

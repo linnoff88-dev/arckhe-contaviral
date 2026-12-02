@@ -40,8 +40,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHê{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHê:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -108,9 +108,9 @@
   <a class="brand" href="#top"><span class="emoji">ê°Å¸Â§Â¾</span> contaviral</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="ARCKHê" href="https://ARCKHê AI" target="_blank" rel="noopener">ARCKHê AI</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://ARCKHê.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">O que êÂ©</a>
@@ -142,7 +142,7 @@
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>O contaviral êÂ© um sistema que faz, sozinho, vêÂ­deos verticais (9:16) de 2 a 3 minutos com o resumo do que os 10 maiores canais de contabilidade e tributos do YouTube disseram: novas leis e portarias, Reforma TributêÂ¡ria (IBS, CBS, Imposto Seletivo) e o impacto nas empresas, MEI e Simples Nacional, obrigaêÂ§êÂµes fiscais, IA nos escritêÂ³rios. Ele "assiste" aos vêÂ­deos pela transcriêÂ§êÂ£o, separa os fatos e os nêÂºmeros com a fonte de cada um e monta um vêÂ­deo com nêÂºmeros grandes, carimbos (MUDOU A REGRA, PROPOSTA, PRAZO, ALERTA) e o Nei (Nei Maldaner, criador do ARCKHê) comentando em avatar. Proposta êÂ© tratada como proposta, polêÂ­tica nêÂ£o tem lado e nada vira conselho: nêÂ£o substitui orientaêÂ§êÂ£o de um contador. Serve para contadores e empresêÂ¡rios que querem saber, em poucos minutos, o que os principais canais andam falando. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen.</p>
+  <p>O contaviral êÂ© um sistema que faz, sozinho, vêÂ­deos verticais (9:16) de 2 a 3 minutos com o resumo do que os 10 maiores canais de contabilidade e tributos do YouTube disseram: novas leis e portarias, Reforma TributêÂ¡ria (IBS, CBS, Imposto Seletivo) e o impacto nas empresas, MEI e Simples Nacional, obrigaêÂ§êÂµes fiscais, IA nos escritêÂ³rios. Ele "assiste" aos vêÂ­deos pela transcriêÂ§êÂ£o, separa os fatos e os nêÂºmeros com a fonte de cada um e monta um vêÂ­deo com nêÂºmeros grandes, carimbos (MUDOU A REGRA, PROPOSTA, PRAZO, ALERTA) e o Nei (Nei Maldaner, criador do ARCKHÉ) comentando em avatar. Proposta êÂ© tratada como proposta, polêÂ­tica nêÂ£o tem lado e nada vira conselho: nêÂ£o substitui orientaêÂ§êÂ£o de um contador. Serve para contadores e empresêÂ¡rios que querem saber, em poucos minutos, o que os principais canais andam falando. Roda num computador com GPU, com a assinatura do Claude Code e do HeyGen.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
@@ -171,12 +171,12 @@
     <span>YouTube + bot</span>
   </div>
   <div class="grid g3" style="margin-top:26px">
-    <div class="card"><div class="num">1</div><h3>Coleta e transcriêÂ§êÂ£o</h3><p>Lista os vêÂ­deos dos canais de <code>canais.json</code> (sêÂ³ metadados, yt-dlp), escolhe primeiro o mais visto de cada canal (atêÂ© 3 por canal, sem repetir vêÂ­deo jêÂ¡ usado e pulando vêÂ­deo/live com mais de 75 min), pega a legenda do YouTube e, se nêÂ£o houver, baixa o êÂ¡udio e transcreve localmente (ARCKHêvox, Whisper large-v3).</p></div>
+    <div class="card"><div class="num">1</div><h3>Coleta e transcriêÂ§êÂ£o</h3><p>Lista os vêÂ­deos dos canais de <code>canais.json</code> (sêÂ³ metadados, yt-dlp), escolhe primeiro o mais visto de cada canal (atêÂ© 3 por canal, sem repetir vêÂ­deo jêÂ¡ usado e pulando vêÂ­deo/live com mais de 75 min), pega a legenda do YouTube e, se nêÂ£o houver, baixa o êÂ¡udio e transcreve localmente (ARCKHÉvox, Whisper large-v3).</p></div>
     <div class="card"><div class="num">2</div><h3>Roteiro</h3><p>O <code>claude -p</code> lêÂª as transcriêÂ§êÂµes e grava <code>base.md</code> (cada fato, quem disse, o vêÂ­deo e o trecho literal), <code>roteiro.json</code> (falas e visuais) e <code>legenda.txt</code>.</p></div>
-    <div class="card"><div class="num">3</div><h3>ConferêÂªncia</h3><p>O <code>auto/checar.py</code> confere os trechos na transcriêÂ§êÂ£o, os nêÂºmeros por extenso na fala, pelo menos 5 assuntos, o aviso "NêÂ£o substitui orientaêÂ§êÂ£o de um contador." e o CTA do ARCKHê AI. Reprovou: volta uma vez para correêÂ§êÂ£o.</p></div>
+    <div class="card"><div class="num">3</div><h3>ConferêÂªncia</h3><p>O <code>auto/checar.py</code> confere os trechos na transcriêÂ§êÂ£o, os nêÂºmeros por extenso na fala, pelo menos 5 assuntos, o aviso "NêÂ£o substitui orientaêÂ§êÂ£o de um contador." e o CTA do ARCKHÉ AI. Reprovou: volta uma vez para correêÂ§êÂ£o.</p></div>
     <div class="card"><div class="num">4</div><h3>Avatar</h3><p>O HeyGen gera o avatar do Nei pelo estêÂºdio (assinatura). Se falhar, sai a versêÂ£o com a foto e a voz do Nei, que sêÂ³ vai ao bot.</p></div>
     <div class="card"><div class="num">5</div><h3>VêÂ­deo</h3><p>O <code>motor/palco.html</code> êÂ© renderizado quadro a quadro pelo Playwright, com contadores, carimbos e a fonte na tela. A imagem êÂ© a miniatura do vêÂ­deo do canal.</p></div>
-    <div class="card"><div class="num">6</div><h3>PublicaêÂ§êÂ£o</h3><p>Na agenda, o vêÂ­deo pronto vai primeiro ao bot v3 como prêÂ©via; êÂ s 13:00 o <code>auto/publicar-pendente.sh</code> publica no YouTube ARCKHê TIA (lives2) pelo <code>yt-pubx</code> e manda o link ao bot.</p></div>
+    <div class="card"><div class="num">6</div><h3>PublicaêÂ§êÂ£o</h3><p>Na agenda, o vêÂ­deo pronto vai primeiro ao bot v3 como prêÂ©via; êÂ s 13:00 o <code>auto/publicar-pendente.sh</code> publica no YouTube ARCKHÉ TIA (lives2) pelo <code>yt-pubx</code> e manda o link ao bot.</p></div>
   </div>
 </div></section>
 
@@ -203,13 +203,13 @@
 <section id="pre"><div class="wrap">
   <span class="chip">PrêÂ©-requisitos</span>
   <h2>O que precisa estar na mêÂ¡quina</h2>
-  <p class="sub">O contaviral nêÂ£o êÂ© um app isolado: ele usa outras ferramentas do ecossistema ARCKHê, todas em <code>~/projetos/</code>, num computador com GPU. O repositêÂ³rio fica em <code>~/projetos/contaviral</code> (os timers do systemd e os links apontam para lêÂ¡).</p>
+  <p class="sub">O contaviral nêÂ£o êÂ© um app isolado: ele usa outras ferramentas do ecossistema ARCKHÉ, todas em <code>~/projetos/</code>, num computador com GPU. O repositêÂ³rio fica em <code>~/projetos/contaviral</code> (os timers do systemd e os links apontam para lêÂ¡).</p>
   <div class="grid g3">
-    <div class="card"><h3>Coleta e transcriêÂ§êÂ£o</h3><p><code>yt-dlp</code> para listar e baixar. <strong>ARCKHêvox</strong> (<code>~/projetos/ARCKHêvox</code>, com <code>baixar_v1.py</code> e <code>transcrever_v1.py</code>) êÂ© o kit local de download e transcriêÂ§êÂ£o com Whisper.</p></div>
+    <div class="card"><h3>Coleta e transcriêÂ§êÂ£o</h3><p><code>yt-dlp</code> para listar e baixar. <strong>ARCKHÉvox</strong> (<code>~/projetos/ARCKHÉvox</code>, com <code>baixar_v1.py</code> e <code>transcrever_v1.py</code>) êÂ© o kit local de download e transcriêÂ§êÂ£o com Whisper.</p></div>
     <div class="card"><h3>Render</h3><p>Node com Playwright e ffmpeg. <code>motor/node_modules</code> êÂ© um link para <code>~/projetos/eventosextremospub/motor/node_modules</code>; sem esse projeto, rode <code>npm install playwright</code> em <code>motor/</code>.</p></div>
     <div class="card"><h3>Roteiro</h3><p><code>claude</code> (Claude Code logado na assinatura, chamado como <code>claude -p</code>). O longo de fim de semana usa o motor <code>~/projetos/explicavideos/engine/v2</code>.</p></div>
     <div class="card"><h3>Avatar e voz</h3><p>O estêÂºdio do HeyGen aberto num navegador em tela virtual (Xvfb <code>:99</code>), com o perfil jêÂ¡ logado do projeto explicavideos. Sem ele, a rodada sai com a foto e a voz clonada do Nei (Chatterbox, voz <code>nei</code>, pelo projeto <code>~/projetos/cardshorts</code>).</p></div>
-    <div class="card"><h3>PublicaêÂ§êÂ£o</h3><p><strong>yt-pubx</strong> (<code>~/projetos/yt-pubx</code>), a ferramenta que publica no YouTube; <strong>lives2</strong> êÂ© o nome dele para o canal ARCKHê TIA.</p></div>
+    <div class="card"><h3>PublicaêÂ§êÂ£o</h3><p><strong>yt-pubx</strong> (<code>~/projetos/yt-pubx</code>), a ferramenta que publica no YouTube; <strong>lives2</strong> êÂ© o nome dele para o canal ARCKHÉ TIA.</p></div>
     <div class="card"><h3>Aviso no Telegram</h3><p>O <strong>bot v3</strong> êÂ© o bot de Telegram do Nei que recebe cada vêÂ­deo e aviso, pelo script <code>~/projetos/refazvideo/ferramentas/enviar_bot_v3.mjs</code>.</p></div>
   </div>
 </div></section>
@@ -220,14 +220,14 @@
   <p class="sub">Comandos reais do repositêÂ³rio, executados na raiz do projeto.</p>
   <div class="step"><div class="b">1</div><div>
     <h3>Baixar o projeto e os irmêÂ£os</h3>
-    <p>O contaviral fica em <code>~/projetos/contaviral</code> e usa projetos pêÂºblicos do ARCKHê ao lado dele. Precisa tambêÂ©m de <code>yt-dlp</code>, <code>ffmpeg</code>, <code>node</code> e do <code>claude</code> logado na assinatura.</p>
+    <p>O contaviral fica em <code>~/projetos/contaviral</code> e usa projetos pêÂºblicos do ARCKHÉ ao lado dele. Precisa tambêÂ©m de <code>yt-dlp</code>, <code>ffmpeg</code>, <code>node</code> e do <code>claude</code> logado na assinatura.</p>
     <pre><span class="k">cd</span> ~/projetos
 <span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-contaviral</span>
-<span class="k">for</span> r <span class="k">in</span> ARCKHêvox yt-pubx cardshorts explicavideos refazvideo eventosextremospub; <span class="k">do</span>
+<span class="k">for</span> r <span class="k">in</span> ARCKHÉvox yt-pubx cardshorts explicavideos refazvideo eventosextremospub; <span class="k">do</span>
   <span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/$r</span>
 <span class="k">done</span>
 <span class="k">cd</span> ~/projetos/arckhe-contaviral/motor &amp;&amp; <span class="k">npm install</span> playwright &amp;&amp; <span class="k">npx playwright install</span> chromium   <span class="c"># render: Playwright + Chromium (o link motor/node_modules nêÂ£o vem no clone)</span></pre>
-    <p>Cada irmêÂ£o tem o prêÂ³prio README com a configuraêÂ§êÂ£o: as credenciais do canal no <a href="https://github.com/linnoff88-dev/yt-pubx" target="_blank" rel="noopener">yt-pubx</a>, o bot de Telegram no <a href="https://github.com/linnoff88-dev/refazvideo" target="_blank" rel="noopener">refazvideo</a>, o perfil do estêÂºdio HeyGen e a tela virtual no <a href="https://github.com/linnoff88-dev/explicavideos" target="_blank" rel="noopener">explicavideos</a>, a transcriêÂ§êÂ£o no <a href="https://github.com/linnoff88-dev/ARCKHêvox" target="_blank" rel="noopener">ARCKHêvox</a> e a voz no <a href="https://github.com/linnoff88-dev/cardshorts" target="_blank" rel="noopener">cardshorts</a>. O teste do passo 3 jêÂ¡ precisa do ARCKHêvox, do cardshorts e do refazvideo; a publicaêÂ§êÂ£o precisa de todos. Para o teste com foto, o cardshorts precisa estar instalado com a voz <code>nei</code> (Chatterbox, na GPU), como no README dele.</p>
+    <p>Cada irmêÂ£o tem o prêÂ³prio README com a configuraêÂ§êÂ£o: as credenciais do canal no <a href="https://github.com/linnoff88-dev/yt-pubx" target="_blank" rel="noopener">yt-pubx</a>, o bot de Telegram no <a href="https://github.com/linnoff88-dev/refazvideo" target="_blank" rel="noopener">refazvideo</a>, o perfil do estêÂºdio HeyGen e a tela virtual no <a href="https://github.com/linnoff88-dev/explicavideos" target="_blank" rel="noopener">explicavideos</a>, a transcriêÂ§êÂ£o no <a href="https://github.com/linnoff88-dev/ARCKHÉvox" target="_blank" rel="noopener">ARCKHÉvox</a> e a voz no <a href="https://github.com/linnoff88-dev/cardshorts" target="_blank" rel="noopener">cardshorts</a>. O teste do passo 3 jêÂ¡ precisa do ARCKHÉvox, do cardshorts e do refazvideo; a publicaêÂ§êÂ£o precisa de todos. Para o teste com foto, o cardshorts precisa estar instalado com a voz <code>nei</code> (Chatterbox, na GPU), como no README dele.</p>
   </div></div>
   <div class="step"><div class="b">2</div><div>
     <h3>Escolher os canais</h3>
@@ -251,7 +251,7 @@
 <span class="k">VALIDAR=1 auto/rodar.sh</span> diario 2026-10-27        <span class="c"># ediêÂ§êÂ£o de teste (pasta -validacao), nunca vai ao YouTube</span>
 <span class="c"># igual, sem depender do terminal aberto:</span>
 <span class="k">systemd-run</span> --user --unit contaviral-mao --setenv=PATH=$HOME/.local/bin:$HOME/.npm-global/bin:/usr/local/bin:/usr/bin:/bin --setenv=DISPLAY=:99 /bin/bash ~/projetos/arckhe-contaviral/auto/rodar.sh diario 2026-10-27</pre>
-    <p class="sub" style="margin-top:10px">Rodada êÂ  mêÂ£o publica no lives2 na hora, logo depois do avatar. SêÂ³ a agenda (timers) espera as 13:00. Avatar (estêÂºdio HeyGen do Nei), canal ARCKHê TIA e bot sêÂ£o contas do dono: quem clona usa as prêÂ³prias contas, configuradas nos projetos irmêÂ£os.</p>
+    <p class="sub" style="margin-top:10px">Rodada êÂ  mêÂ£o publica no lives2 na hora, logo depois do avatar. SêÂ³ a agenda (timers) espera as 13:00. Avatar (estêÂºdio HeyGen do Nei), canal ARCKHÉ TIA e bot sêÂ£o contas do dono: quem clona usa as prêÂ³prias contas, configuradas nos projetos irmêÂ£os.</p>
   </div></div>
   <div class="step"><div class="b">5</div><div>
     <h3>Pular uma rodada</h3>
@@ -268,7 +268,7 @@
   </div></div>
   <div class="step"><div class="b">7</div><div>
     <h3>Acompanhar no Telegram e no YouTube</h3>
-    <p>Na agenda, o bot v3 recebe a prêÂ©via depois das 10:00 e o link do ARCKHê TIA (lives2) depois das 13:00. Rodada êÂ  mêÂ£o (passo 4) publica na hora. Se nêÂ£o houver pauta ou algo falhar, o bot recebe o aviso.</p>
+    <p>Na agenda, o bot v3 recebe a prêÂ©via depois das 10:00 e o link do ARCKHÉ TIA (lives2) depois das 13:00. Rodada êÂ  mêÂ£o (passo 4) publica na hora. Se nêÂ£o houver pauta ou algo falhar, o bot recebe o aviso.</p>
   </div></div>
 </div></section>
 
@@ -282,7 +282,7 @@
     <div class="card"><h3>ê°Å¸âÅ Proposta nêÂ£o êÂ© regra</h3><p>Projeto de lei, proposta ou regulamentaêÂ§êÂ£o pendente aparece como PROPOSTA. Lei, portaria, alêÂ­quota e prazo sêÂ³ como o canal disse.</p></div>
     <div class="card"><h3>ê¢Å¡âê¯Â¸Â PolêÂ­tica sem lado</h3><p>Governo, Congresso e eleiêÂ§êÂ£o: tudo atribuêÂ­do a quem disse, sem opiniêÂ£o do Nei.</p></div>
     <div class="card"><h3>ê°Å¸Å¡Â« Sem propaganda</h3><p>Curso, mentoria, escritêÂ³rio ou sistema do influenciador nêÂ£o entram, e "pague menos imposto" nêÂ£o vira manchete.</p></div>
-    <div class="card"><h3>ê°Å¸âÂ£ê¯Â¸Â Tom do Nei e CTA</h3><p>Fala no tom do Nei ("vocêÂª"), com nêÂºmeros por extenso. No fim, uma pergunta para comentar e o CTA do ARCKHê AI.</p></div>
+    <div class="card"><h3>ê°Å¸âÂ£ê¯Â¸Â Tom do Nei e CTA</h3><p>Fala no tom do Nei ("vocêÂª"), com nêÂºmeros por extenso. No fim, uma pergunta para comentar e o CTA do ARCKHÉ AI.</p></div>
   </div>
 </div></section>
 
@@ -291,7 +291,7 @@
     <div class="pill">yt-dlp + Whisper</div><div class="pill">Claude Code</div><div class="pill">Playwright + ffmpeg</div><div class="pill">HeyGen (estêÂºdio)</div>
     <p style="margin-top:18px">contaviral êÂ· nêÂ£o substitui orientaêÂ§êÂ£o de um contador êÂ· conteêÂºdo citado pertence aos canais de origem êÂ· licenêÂ§a MIT êÂ·
       <a href="https://github.com/linnoff88-dev/arckhe-contaviral">linnoff88-dev/contaviral</a> êÂ·
-      <a href="https://ARCKHê AI">ARCKHê AI</a></p>
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

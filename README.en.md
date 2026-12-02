@@ -24,7 +24,7 @@ Central do Microempreendedor êÂ· Sua Contadora êÂ· FlêÂ¡via Holan
 |---|---|---|---|
 | 1 | Lists the channels' videos for the period (metadata only) | `coleta/listar.py` (called by `auto/rodar.sh`) | ê¢Å¡â¢ê¯Â¸Â script |
 | 2 | Picks 1 video per channel (the most viewed), never repeating a video already used | `auto/rodar.sh` + `auto/usados.py` | ê¢Å¡â¢ê¯Â¸Â script |
-| 3 | Takes the YouTube caption; if there isn't one, downloads the audio and transcribes locally (ARCKHêvox, Whisper large-v3) | `coleta/transcrever.sh` + `coleta/legenda_yt.py` | ê¢Å¡â¢ê¯Â¸Â script |
+| 3 | Takes the YouTube caption; if there isn't one, downloads the audio and transcribes locally (ARCKHÉvox, Whisper large-v3) | `coleta/transcrever.sh` + `coleta/legenda_yt.py` | ê¢Å¡â¢ê¯Â¸Â script |
 | 4 | Writes `base.md` (fact + literal excerpt), `roteiro.json` and `legenda.txt` | `claude -p` with `auto/roteiro.md` | ê°Å¸Â¤â `claude -p` |
 | 5 | Checks excerpts, numbers spelled out, 5+ topics and the notice "NêÂ£o substitui orientaêÂ§êÂ£o de um contador" (It does not replace guidance from an accountant); 1 correction | `auto/checar.py` | ê¢Å¡â¢ê¯Â¸Â script |
 | 6 | Nei's avatar in the HeyGen studio (subscription); if it fails, Nei's photo + voice | `motor/avatar_heygen.sh` / `motor/narrar.py` | ê¢Å¡â¢ê¯Â¸Â script |
@@ -50,7 +50,7 @@ Schedule (`systemd/contaviral-*.timer`): generation at 10:00 (diario Monê¢â
 - Laws, normative instructions, ordinances, tax rates, deadlines and amounts only as they appear in the influencer's speech.
 - A proposal, bill or pending regulation is not a rule in force (PROPOSTA stamp ê¢â¬â proposal).
 - Politics without sides; the influencer's advertising (course, mentoring, accounting firm) doesn't go in; "pay less tax" never becomes a headline.
-- Spoken in Nei's tone, addressing the viewer as "vocêÂª", with numbers spelled out in words. At the end: a question to comment on and the ARCKHê AI CTA.
+- Spoken in Nei's tone, addressing the viewer as "vocêÂª", with numbers spelled out in words. At the end: a question to comment on and the ARCKHÉ AI CTA.
 - HeyGen only through the subscription studio. The plan-change offer is always declined.
 
 ## License

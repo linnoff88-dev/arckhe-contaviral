@@ -1,6 +1,6 @@
 # Tarefa: roteiro do contaviral ({MODO}, {DATA})
 
-VocêÂª monta o roteiro de um vêÂ­deo 9:16 do **contaviral**: o que os maiores canais de contabilidade e tributos do YouTube (novas leis e portarias, Reforma TributêÂ¡ria e o impacto nas empresas, MEI e Simples Nacional, imposto de renda, sistemas fiscais como SPED, notas e obrigaêÂ§êÂµes, IA e automaêÂ§êÂ£o nos escritêÂ³rios, oportunidades de serviêÂ§o para contadores) disseram, com nêÂºmeros grandes, fonte na tela, o Nei comentando e CTA do ARCKHê AI no fim. Trabalhe sêÂ³ com os arquivos abaixo. NêÂ£o use a internet nem outra API.
+VocêÂª monta o roteiro de um vêÂ­deo 9:16 do **contaviral**: o que os maiores canais de contabilidade e tributos do YouTube (novas leis e portarias, Reforma TributêÂ¡ria e o impacto nas empresas, MEI e Simples Nacional, imposto de renda, sistemas fiscais como SPED, notas e obrigaêÂ§êÂµes, IA e automaêÂ§êÂ£o nos escritêÂ³rios, oportunidades de serviêÂ§o para contadores) disseram, com nêÂºmeros grandes, fonte na tela, o Nei comentando e CTA do ARCKHÉ AI no fim. Trabalhe sêÂ³ com os arquivos abaixo. NêÂ£o use a internet nem outra API.
 
 ## Entrada
 - Pasta da ediêÂ§êÂ£o: `{ED}`. Escreva nela apenas os arquivos pedidos.
@@ -27,9 +27,9 @@ Uma tabela com as colunas `| NêÂºmero usado | Quem disse | VêÂ­deo | D
 
 ### 2. `{ED}/roteiro.json`
 Mesmo formato da ediêÂ§êÂ£o de referêÂªncia:
-- `marca`: "ARCKHê êÂ· RADAR CONTêÂBIL".
+- `marca`: "ARCKHÉ êÂ· RADAR CONTêÂBIL".
 - `selo`: perêÂ­odo, por exemplo "YOUTUBE êÂ· 09/10" ou "YOUTUBE êÂ· 03 A 08/10".
-- `avatar`: `{"img": "img/avatar-teste.jpg", "tag": "<b>NEI MALDANER</b> êÂ· ARCKHê"}`.
+- `avatar`: `{"img": "img/avatar-teste.jpg", "tag": "<b>NEI MALDANER</b> êÂ· ARCKHÉ"}`.
 - `hero` êÂ© o quadro 0. Leva:
   - a data `{DATA_BR}` com o dia da semana;
   - o tema;
@@ -57,14 +57,14 @@ Regras das `falas`:
 - **Texto falado (`fala`), no tom do Nei:**
   - Tratar por "vocêÂª" (nunca "tu", "teu", "te prepara"; o Nei pediu em 10/10/2026), frases curtas.
   - Escrever TODOS os nêÂºmeros e anos por extenso, sem algarismo: "sete vêÂ­rgula sete por cento", "dois mil e vinte e oito".
-  - Siglas lidas como se fala ("êÂ­ bêÂª êÂ©sse" para IBS, "cêÂª bêÂª êÂ©sse" para CBS, "mêÂ©i" para MEI, "ispêÂ©di" para SPED, "imposto de renda" para IR, "cêÂª ene pêÂª jota" para CNPJ). EndereêÂ§o do governo se fala sem "ponto": "gov bêÂª êÂ©rre". Na tela (`caixa`, `fonte`) continua a sigla escrita. O CTA "ARCKHê ponto club" nêÂ£o muda. Sem emoji.
+  - Siglas lidas como se fala ("êÂ­ bêÂª êÂ©sse" para IBS, "cêÂª bêÂª êÂ©sse" para CBS, "mêÂ©i" para MEI, "ispêÂ©di" para SPED, "imposto de renda" para IR, "cêÂª ene pêÂª jota" para CNPJ). EndereêÂ§o do governo se fala sem "ponto": "gov bêÂª êÂ©rre". Na tela (`caixa`, `fonte`) continua a sigla escrita. O CTA "ARCKHÉ ponto club" nêÂ£o muda. Sem emoji.
 - **`em` (êÂ¢ncora):** uma palavra comum que estêÂ¡ na fala, nunca um nêÂºmero.
 - **PenêÂºltima fala:** gancho de comentêÂ¡rio. êâ° uma pergunta que chama a pessoa a contar onde ela estêÂ¡ e como êÂ© aêÂ­ (Nei, 13/10/2026): "VocêÂª êÂ© contador ou empresêÂ¡rio? Como isso afeta vocêÂª? Comente aqui" (adapte ao tema: de onde vocêÂª estêÂ¡ assistindo, como estêÂ¡ o seu escritêÂ³rio, se o seu negêÂ³cio jêÂ¡ sentiu a mudanêÂ§a), com `"limpa": true`. A `fonte` dela êÂ© "<b>NêÂ£o substitui orientaêÂ§êÂ£o de um contador.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
 - **êÅ¡ltima fala:** CTA com `fundo` "img/cta.jpg" e `"limpa": true`.
-  - Fala: uma ponte curta do tema para a IA, mais "VocêÂª pode aprender isso no ARCKHê ponto club, com cursos gratuitos." (Nei, 13/10/2026: o CTA diz que dêÂ¡ pra APRENDER no ARCKHê AI)
-  - O CTA êÂ© SEMPRE sêÂ³ o ARCKHê AI: nêÂ£o citar canal do YouTube, ARCKHê TIA, ARCKHê Pro, "vêÂ­deo longo", "se inscreva" nem outro destino.
+  - Fala: uma ponte curta do tema para a IA, mais "VocêÂª pode aprender isso no ARCKHÉ ponto club, com cursos gratuitos." (Nei, 13/10/2026: o CTA diz que dêÂ¡ pra APRENDER no ARCKHÉ AI)
+  - O CTA êÂ© SEMPRE sêÂ³ o ARCKHÉ AI: nêÂ£o citar canal do YouTube, ARCKHÉ TIA, ARCKHÉ Pro, "vêÂ­deo longo", "se inscreva" nem outro destino.
   - `hero` igual ao da referêÂªncia (GESTêÆO DE / AGENTES DE IA / img/cta.jpg).
-  - `caixa` tipo cta com "ARCKHê AI".
+  - `caixa` tipo cta com "ARCKHÉ AI".
 - **Contabilidade e tributos (regras duras):**
   - Relatar e atribuir sempre ("segundo ela", "o Fellipe Guerra explica"). Nunca vira conselho do Nei.
   - Nada de "faêÂ§a X" como instruêÂ§êÂ£o contêÂ¡bil ou tributêÂ¡ria para o caso de quem assiste: imposto depende do caso (regime, faturamento, atividade, estado). Quando a fala disser o que alguêÂ©m pode fazer, fechar com "cada caso êÂ© um caso: fale com o seu contador".
