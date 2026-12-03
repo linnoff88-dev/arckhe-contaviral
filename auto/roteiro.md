@@ -62,7 +62,7 @@ Regras das `falas`:
 - **PenêÂºltima fala:** gancho de comentêÂ¡rio. êâ° uma pergunta que chama a pessoa a contar onde ela estêÂ¡ e como êÂ© aêÂ­ (Nei, 13/10/2026): "VocêÂª êÂ© contador ou empresêÂ¡rio? Como isso afeta vocêÂª? Comente aqui" (adapte ao tema: de onde vocêÂª estêÂ¡ assistindo, como estêÂ¡ o seu escritêÂ³rio, se o seu negêÂ³cio jêÂ¡ sentiu a mudanêÂ§a), com `"limpa": true`. A `fonte` dela êÂ© "<b>NêÂ£o substitui orientaêÂ§êÂ£o de um contador.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
 - **êÅ¡ltima fala:** CTA com `fundo` "img/cta.jpg" e `"limpa": true`.
   - Fala: uma ponte curta do tema para a IA, mais "VocêÂª pode aprender isso no ARCKHÉ ponto club, com cursos gratuitos." (Nei, 13/10/2026: o CTA diz que dêÂ¡ pra APRENDER no ARCKHÉ AI)
-  - O CTA êÂ© SEMPRE sêÂ³ o ARCKHÉ AI: nêÂ£o citar canal do YouTube, ARCKHÉ TIA, ARCKHÉ Pro, "vêÂ­deo longo", "se inscreva" nem outro destino.
+  - O CTA êÂ© SEMPRE sêÂ³ o ARCKHÉ AI: nêÂ£o citar canal do YouTube, ARCKHÉ TIA, ARCKHÉ AI, "vêÂ­deo longo", "se inscreva" nem outro destino.
   - `hero` igual ao da referêÂªncia (GESTêÆO DE / AGENTES DE IA / img/cta.jpg).
   - `caixa` tipo cta com "ARCKHÉ AI".
 - **Contabilidade e tributos (regras duras):**
