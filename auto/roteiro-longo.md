@@ -1,96 +1,96 @@
 # Tarefa: roteiro do contaviral LONGO 16:9 ({MODO}, {DATA})
 
-VocêÂª monta o roteiro de um vêÂ­deo **16:9 de 5 a 7 minutos** do **contaviral**, para o canal Radar Viral (lives24) no YouTube:
-**"A semana explicada"**. O curto 9:16 da mesma rodada dêÂ¡ sêÂ³ o placar; este vêÂ­deo EXPLICA cada assunto: o que
-cada influenciador disse, o que isso quer dizer, o contexto e os nêÂºmeros com fonte. O Nei (avatar) apresenta.
-Trabalhe sêÂ³ com os arquivos abaixo. NêÂ£o use a internet nem outra API.
+Você monta o roteiro de um vídeo **16:9 de 5 a 7 minutos** do **contaviral**, para o canal Radar Viral (lives24) no YouTube:
+**"A semana explicada"**. O curto 9:16 da mesma rodada dá só o placar; este vídeo EXPLICA cada assunto: o que
+cada influenciador disse, o que isso quer dizer, o contexto e os números com fonte. O Nei (avatar) apresenta.
+Trabalhe só com os arquivos abaixo. Não use a internet nem outra API.
 
 ## Entrada
-- Pasta da ediêÂ§êÂ£o: `{ED}`. Escreva nela apenas os arquivos pedidos.
-- VêÂ­deos do perêÂ­odo: `{ED}/videos.tsv` (handle, data, id, duraêÂ§êÂ£o em s, views, canal, têÂ­tulo).
-- TranscriêÂ§êÂµes: `{TX}/<id>/transcript.txt`, sêÂ³ dos ids em `{ED}/transcritos.txt`.
+- Pasta da edição: `{ED}`. Escreva nela apenas os arquivos pedidos.
+- Vídeos do período: `{ED}/videos.tsv` (handle, data, id, duração em s, views, canal, título).
+- Transcrições: `{TX}/<id>/transcript.txt`, só dos ids em `{ED}/transcritos.txt`.
 - Canais e ranking: `{RAIZ}/canais.json`.
 - Esquema do roteiro e das deixas: docstring de `{RAIZ}/motor/gerar_cena_longo.py`.
 - Tipos de shot: tabela "Primitivos" de `~/projetos/explicavideos/engine/v2/AUTHORING.md` + os de dados abaixo.
-- Curto da mesma semana (para nêÂ£o contradizer): `{CURTO}/roteiro.json`, se existir.
+- Curto da mesma semana (para não contradizer): `{CURTO}/roteiro.json`, se existir.
 
 ## Modo
 {INSTRUCAO_MODO}
 
-## SaêÂ­da
-Grave TODOS estes arquivos, ou sêÂ³ o `SEM_PAUTA.txt`.
+## Saída
+Grave TODOS estes arquivos, ou só o `SEM_PAUTA.txt`.
 
 ### 1. `{ED}/base.md`
-Tabela `| NêÂºmero ou fato usado | Quem disse | VêÂ­deo | Data | Trecho da transcriêÂ§êÂ£o |`, uma linha por nêÂºmero OU fato
-explicado no vêÂ­deo (no longo sêÂ£o de 12 a 30 linhas). **VêÂ­deo** = id do videos.tsv. **Trecho** entre aspas retas,
-cêÂ³pia LITERAL de um pedaêÂ§o contêÂ­nuo do transcript.txt desse id, de 6 a 30 palavras, sem editar nem juntar pedaêÂ§os.
-Um script confere cada trecho; se algum nêÂ£o estiver no transcript, o vêÂ­deo êÂ© descartado.
+Tabela `| Número ou fato usado | Quem disse | Vídeo | Data | Trecho da transcrição |`, uma linha por número OU fato
+explicado no vídeo (no longo são de 12 a 30 linhas). **Vídeo** = id do videos.tsv. **Trecho** entre aspas retas,
+cópia LITERAL de um pedaço contínuo do transcript.txt desse id, de 6 a 30 palavras, sem editar nem juntar pedaços.
+Um script confere cada trecho; se algum não estiver no transcript, o vídeo é descartado.
 
-### 2. `{ED}/roteiro.json` (formato longo ê¢â¬â ver a docstring)
-- `marca`: "<b>RADAR VIRAL</b> êÂ· RADAR CONTêÂBIL". `avatar`: `{"img": "img/avatar-teste.jpg"}`.
-- `capitulos`: `c0` = abertura (sem `nome`); depois **um capêÂ­tulo por influenciador com assunto forte** (3 a 5
-  capêÂ­tulos; quem nêÂ£o disse nada relevante fica de fora); por êÂºltimo `cz` = fecho (sem `nome`). Cada capêÂ­tulo de
-  influenciador tem `nome`, `kicker` (o `rk` do canais.json, ex.: "REFORMA TRIBUTêÂRIA"), `sub` ("Canal êÂ· dd/mm"),
-  `foto` `img/<id>.jpg`, `titulo` (o assunto em atêÂ© 40 caracteres) e `takeaway` (frase de atêÂ© 60 caracteres com
-  `**destaque**`: a conclusêÂ£o do capêÂ­tulo).
-- `falas`: de 30 a 60 falas, **de 800 a 1000 palavras no total** (ê¢â°Ë 5,5 a 7 min). Cada fala tem `id` (f1, f2ê¢â¬Â¦), `cap`,
-  `fala`, `shots` (1 ou 2), `fonte` quando cita alguêÂ©m ("<b>Fonte:</b> Canal, YouTube, dd/mm/aaaa êÂ· ê¢â¬ÅtêÂ­tulo curtoê¢â¬Â")
-  e `destaque` (palavras para a legenda em êÂ¢mbar).
+### 2. `{ED}/roteiro.json` (formato longo — ver a docstring)
+- `marca`: "<b>RADAR VIRAL</b> · RADAR CONTÁBIL". `avatar`: `{"img": "img/avatar-teste.jpg"}`.
+- `capitulos`: `c0` = abertura (sem `nome`); depois **um capítulo por influenciador com assunto forte** (3 a 5
+  capítulos; quem não disse nada relevante fica de fora); por último `cz` = fecho (sem `nome`). Cada capítulo de
+  influenciador tem `nome`, `kicker` (o `rk` do canais.json, ex.: "REFORMA TRIBUTÁRIA"), `sub` ("Canal · dd/mm"),
+  `foto` `img/<id>.jpg`, `titulo` (o assunto em até 40 caracteres) e `takeaway` (frase de até 60 caracteres com
+  `**destaque**`: a conclusão do capítulo).
+- `falas`: de 30 a 60 falas, **de 800 a 1000 palavras no total** (≈ 5,5 a 7 min). Cada fala tem `id` (f1, f2…), `cap`,
+  `fala`, `shots` (1 ou 2), `fonte` quando cita alguém ("<b>Fonte:</b> Canal, YouTube, dd/mm/aaaa · “título curto”")
+  e `destaque` (palavras para a legenda em âmbar).
 
 **Abertura (c0, 3 a 5 falas):**
-- f1 comeêÂ§a com o shot `{"type":"hook","at":"@start","capa":true,"data":"{DATA_BR} êÂ· <DIA DA SEMANA>","linhas":[
-  {"text":"A SEMANA EXPLICADA","size":96},{"text":"<NêÅ¡MERO MAIS FORTE>","size":150,"cor":"#3ef0a0"},
-  {"text":"<linha êÂ¢mbar curta>","size":92,"cor":"#ffb638"}],"sub":"<promessa>","fotos":["img/<id>.jpg", ê¢â¬Â¦]}`
-  (fotos = miniaturas dos vêÂ­deos dos capêÂ­tulos, atêÂ© 5; SEM `src`).
-- A 1êÂª frase diz o GANHO de quem assiste ("Em seis minutos vocêÂª entende o que os maiores canais de contabilidade do YouTube
-  disseram nesta semana e o que isso muda para vocêÂª"). Nunca abrir com "OlêÂ¡", "Neste vêÂ­deo" ou "Imagine".
-- Depois, a prêÂ©via: um `bullets` (row) com os capêÂ­tulos e um "no fim: ê¢â¬Â¦" que prende atêÂ© o final.
+- f1 começa com o shot `{"type":"hook","at":"@start","capa":true,"data":"{DATA_BR} · <DIA DA SEMANA>","linhas":[
+  {"text":"A SEMANA EXPLICADA","size":96},{"text":"<NÚMERO MAIS FORTE>","size":150,"cor":"#3ef0a0"},
+  {"text":"<linha âmbar curta>","size":92,"cor":"#ffb638"}],"sub":"<promessa>","fotos":["img/<id>.jpg", …]}`
+  (fotos = miniaturas dos vídeos dos capítulos, até 5; SEM `src`).
+- A 1ª frase diz o GANHO de quem assiste ("Em seis minutos você entende o que os maiores canais de contabilidade do YouTube
+  disseram nesta semana e o que isso muda para você"). Nunca abrir com "Olá", "Neste vídeo" ou "Imagine".
+- Depois, a prévia: um `bullets` (row) com os capítulos e um "no fim: …" que prende até o final.
 
-**Cada capêÂ­tulo de influenciador (5 a 10 falas, 120 a 200 palavras):**
+**Cada capítulo de influenciador (5 a 10 falas, 120 a 200 palavras):**
 1. Abre com o nome falado ("Agora, a Sua Contadora.") e o shot `ficha`.
-2. O QUE ELE DISSE: shot `citacao` com o trecho literal (pode encurtar com "ê¢â¬Â¦"; o texto da citaêÂ§êÂ£o TEM de estar no
-   base.md) e, se houver, `numero` com o nêÂºmero principal.
-3. O QUE ISSO QUER DIZER: a explicaêÂ§êÂ£o, em linguagem simples, usando Sêâ o que estêÂ¡ nas transcriêÂ§êÂµes (o raciocêÂ­nio, os
-   dados e os exemplos que ele mesmo deu). Pode definir termo bêÂ¡sico (o que êÂ© usucapiêÂ£o, BPC, justa causa). Nada de fato ou
-   nêÂºmero de fora das transcriêÂ§êÂµes. Visuais: `compare`, `timeline`, `bullets`, `flow`, `statement`, `grafico` (sêÂ³
-   sêÂ©rie dita no vêÂ­deo), `carimbo` com `"keep": true` (MUDOU A REGRA / PROPOSTA / PRAZO / ALERTA / POLêÅ MICA / DEPENDE DO CASO).
-4. Fecha com uma frase-sêÂ­ntese (êÂ© o `takeaway` do capêÂ­tulo).
-- DivergêÂªncia entre eles (um diz que dêÂ¡, outro diz que nêÂ£o dêÂ¡) êÂ© ouro: mostre com `compare`, sempre atribuêÂ­do.
+2. O QUE ELE DISSE: shot `citacao` com o trecho literal (pode encurtar com "…"; o texto da citação TEM de estar no
+   base.md) e, se houver, `numero` com o número principal.
+3. O QUE ISSO QUER DIZER: a explicação, em linguagem simples, usando SÓ o que está nas transcrições (o raciocínio, os
+   dados e os exemplos que ele mesmo deu). Pode definir termo básico (o que é usucapião, BPC, justa causa). Nada de fato ou
+   número de fora das transcrições. Visuais: `compare`, `timeline`, `bullets`, `flow`, `statement`, `grafico` (só
+   série dita no vídeo), `carimbo` com `"keep": true` (MUDOU A REGRA / PROPOSTA / PRAZO / ALERTA / POLÊMICA / DEPENDE DO CASO).
+4. Fecha com uma frase-síntese (é o `takeaway` do capítulo).
+- Divergência entre eles (um diz que dá, outro diz que não dá) é ouro: mostre com `compare`, sempre atribuído.
 
 **Fecho (cz, 3 a 5 falas):**
-- Resumo em `bullets` (um item por capêÂ­tulo).
-- Gancho de comentêÂ¡rio: pergunta sobre o tema ("E vocêÂª? ê¢â¬Â¦ Comente aqui."), com `fonte` "<b>NêÂ£o substitui orientaêÂ§êÂ£o
+- Resumo em `bullets` (um item por capítulo).
+- Gancho de comentário: pergunta sobre o tema ("E você? … Comente aqui."), com `fonte` "<b>Não substitui orientação
   de um contador.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
-- êÅ¡ltima fala: CTA ê¢â¬â ponte curta do tema para a IA + "Se prepare pra gestêÂ£o de agentes de IA com o curso gratuito do ARCKHÉ
-  ponto club." O CTA êÂ© SEMPRE sêÂ³ o ARCKHÉ AI: nêÂ£o citar canal do YouTube, "inscreva-se" nem outro destino. Shots: `{"type":"media","src":"img/cta.jpg","calm":true,"label":"**ARCKHÉ AI** êÂ· gestêÂ£o de agentes de IA"}`
-  e `keyword` "ARCKHÉ AI".
+- Última fala: CTA — ponte curta do tema para a IA + "Se prepare pra gestão de agentes de IA com o curso gratuito do inema
+  ponto club." O CTA é SEMPRE só o linnoff88-dev.github.io/arckhe-contaviral: não citar canal do YouTube, "inscreva-se" nem outro destino. Shots: `{"type":"media","src":"img/cta.jpg","calm":true,"label":"**linnoff88-dev.github.io/arckhe-contaviral** · gestão de agentes de IA"}`
+  e `keyword` "linnoff88-dev.github.io/arckhe-contaviral".
 
-**Shots ê¢â¬â regras:**
-- `at` e todo `*_at` = DEIXA: trecho literal de 1 a 4 palavras da PRêâPRIA fala, sêÂ³ palavras comuns ê¢â¬â nunca nêÂºmero,
-  nem por extenso ("duzentos", "sete vêÂ­rgula", "por cento"): o tempo vem do Whisper, que escreve nêÂºmero em algarismo.
-  Repetida na fala ê¢â â `"trecho#2"`. Os itens internos (`items`, `lines`, `events`) entram nas deixas das palavras
+**Shots — regras:**
+- `at` e todo `*_at` = DEIXA: trecho literal de 1 a 4 palavras da PRÓPRIA fala, só palavras comuns — nunca número,
+  nem por extenso ("duzentos", "sete vírgula", "por cento"): o tempo vem do Whisper, que escreve número em algarismo.
+  Repetida na fala → `"trecho#2"`. Os itens internos (`items`, `lines`, `events`) entram nas deixas das palavras
   ditas, em ordem.
-- O visual muda a cada ê¢â°Â¤ 10 s (ê¢â°Ë a cada 25 palavras): nunca 3 falas seguidas sem shot novo.
-- êÂrea êÂºtil êÂ  esquerda; textos curtos e grandes: `bullets` ê¢â°Â¤ 4 itens de ê¢â°Â¤ 40 caracteres; `compare` ê¢â°Â¤ 3 linhas por
-  lado; `timeline` ê¢â°Â¤ 5 eventos; `label` de `media` ê¢â°Â¤ 40 caracteres.
-- `statement` com `strike_at`: marque com `~~ê¢â¬Â¦~~` a parte ERRADA ("O novo limite do mêÂ©i ~~jêÂ¡ estêÂ¡ valendo~~"); sem a marca
-  a frase errada fica de pêÂ© na tela.
-- Na TELA os nêÂºmeros podem ir em algarismo ("2.000 mg", "+30%"); na FALA, sempre por extenso.
-- Miniatura do vêÂ­deo citado: `{"type":"media","src":"img/<id>.jpg","calm":true,"zoom":[1,1.15],"label":"Canal êÂ· dd/mm"}`.
-- Dados: `ficha {foto, rk, nome, canal}`, `numero {k, ate, de?, dec?, pre?, unid?, cor?, seta?("ê¢âÂ²"|"ê¢âÂ¼"), l?}`,
+- O visual muda a cada ≤ 10 s (≈ a cada 25 palavras): nunca 3 falas seguidas sem shot novo.
+- Área útil à esquerda; textos curtos e grandes: `bullets` ≤ 4 itens de ≤ 40 caracteres; `compare` ≤ 3 linhas por
+  lado; `timeline` ≤ 5 eventos; `label` de `media` ≤ 40 caracteres.
+- `statement` com `strike_at`: marque com `~~…~~` a parte ERRADA ("O novo limite do méi ~~já está valendo~~"); sem a marca
+  a frase errada fica de pé na tela.
+- Na TELA os números podem ir em algarismo ("2.000 mg", "+30%"); na FALA, sempre por extenso.
+- Miniatura do vídeo citado: `{"type":"media","src":"img/<id>.jpg","calm":true,"zoom":[1,1.15],"label":"Canal · dd/mm"}`.
+- Dados: `ficha {foto, rk, nome, canal}`, `numero {k, ate, de?, dec?, pre?, unid?, cor?, seta?("▲"|"▼"), l?}`,
   `citacao {q, w, k?}`, `grafico {serie[], cor?, rotulo}`, `carimbo {txt, cor?}` (com `"keep": true`).
 
-**Texto falado:** tom do Nei, tratando por "vocêÂª" (nunca "tu"/"teu"), frases curtas; TODOS os nêÂºmeros e anos por extenso ("trinta por cento", "dois mil e vinte e seis"); siglas comuns em maiêÂºsculas (IBS, CBS, MEI, SPED, CNPJ), faladas como se fala ("êÂ­ bêÂª êÂ©sse", "cêÂª bêÂª êÂ©sse", "mêÂ©i", "ispêÂ©di");
+**Texto falado:** tom do Nei, tratando por "você" (nunca "tu"/"teu"), frases curtas; TODOS os números e anos por extenso ("trinta por cento", "dois mil e vinte e seis"); siglas comuns em maiúsculas (IBS, CBS, MEI, SPED, CNPJ), faladas como se fala ("í bê ésse", "cê bê ésse", "méi", "ispédi");
 sem emoji. **Contabilidade e tributos (regras duras):**
   - Relatar e atribuir sempre ("segundo ela", "o Fellipe Guerra explica"). Nunca vira conselho do Nei.
-  - Nada de "faêÂ§a X" como instruêÂ§êÂ£o para o caso de quem assiste: imposto depende do caso. Quando a fala disser o que alguêÂ©m pode fazer, fechar com "cada caso êÂ© um caso: fale com o seu contador".
-  - Lei, instruêÂ§êÂ£o normativa, portaria, alêÂ­quota, prazo, limite e valor sêÂ³ entram se estiverem no transcript, iguais ao que ele disse. Proposta, projeto ou regulamentaêÂ§êÂ£o pendente nêÂ£o êÂ© regra em vigor: a fala diz que êÂ© proposta e quando entra, sêÂ³ se ele disse.
-  - Reforma TributêÂ¡ria (IBS, CBS, Imposto Seletivo, transiêÂ§êÂ£o): sêÂ³ o que ele disse. "Pague menos imposto" ou atalho para nêÂ£o pagar o que êÂ© devido NêÆO vira manchete.
-  - PolêÂ­tica (eleiêÂ§êÂ£o, governo, Congresso): atribuêÂ­da, sem lado, sem opiniêÂ£o do Nei. Propaganda do influenciador (curso, mentoria, escritêÂ³rio, sistema) nêÂ£o entra.
+  - Nada de "faça X" como instrução para o caso de quem assiste: imposto depende do caso. Quando a fala disser o que alguém pode fazer, fechar com "cada caso é um caso: fale com o seu contador".
+  - Lei, instrução normativa, portaria, alíquota, prazo, limite e valor só entram se estiverem no transcript, iguais ao que ele disse. Proposta, projeto ou regulamentação pendente não é regra em vigor: a fala diz que é proposta e quando entra, só se ele disse.
+  - Reforma Tributária (IBS, CBS, Imposto Seletivo, transição): só o que ele disse. "Pague menos imposto" ou atalho para não pagar o que é devido NÃO vira manchete.
+  - Política (eleição, governo, Congresso): atribuída, sem lado, sem opinião do Nei. Propaganda do influenciador (curso, mentoria, escritório, sistema) não entra.
 
 ### 3. `{ED}/legenda.txt`
-Linha 1: têÂ­tulo para o YouTube (atêÂ© 70 caracteres, gancho, pode ter nêÂºmero). Linhas 2ê¢â¬â6: descriêÂ§êÂ£o curta com um
-item por capêÂ­tulo ("Sua Contadora: o novo limite do MEI"). êÅ¡ltima linha: "NêÂ£o substitui orientaêÂ§êÂ£o de um contador."
+Linha 1: título para o YouTube (até 70 caracteres, gancho, pode ter número). Linhas 2–6: descrição curta com um
+item por capítulo ("Sua Contadora: o novo limite do MEI"). Última linha: "Não substitui orientação de um contador."
 
 ### Sem pauta
-Se a semana nêÂ£o tiver pelo menos 3 assuntos fortes, grave sêÂ³ `{ED}/SEM_PAUTA.txt` com o motivo.
+Se a semana não tiver pelo menos 3 assuntos fortes, grave só `{ED}/SEM_PAUTA.txt` com o motivo.

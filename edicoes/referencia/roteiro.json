@@ -1,41 +1,41 @@
 {
- "marca": "ARCKHê êÂ· RADAR FINANCEIRO",
- "selo": "YOUTUBE êÂ· 03 A 08/10",
+ "marca": "ARCKHÉ AI · RADAR FINANCEIRO",
+ "selo": "YOUTUBE · 03 A 08/10",
  "avatar": {
   "img": "img/avatar-teste.jpg",
-  "tag": "<b>NEI MALDANER</b> êÂ· ARCKHê"
+  "tag": "<b>NEI MALDANER</b> · ARCKHÉ AI"
  },
- "hero": "<div class=\"dt\">09/10/2026 êÂ· SEXTA</div><div class=\"t1\">IBOVESPA</div><div class=\"t2\">206.900</div><div class=\"t3\">+7,7% NUM DIA</div><div class=\"t4\">Os 5 maiores influenciadores de finanêÂ§as do Brasil: o que disseram nesta semana</div><div class=\"rostos\"><div style=\"background-image:url('img/pd0Ikbmqju4.jpg')\"></div><div style=\"background-image:url('img/hty8Gb5H4gw.jpg')\"></div><div style=\"background-image:url('img/KgH6dY7IEjk.jpg')\"></div><div style=\"background-image:url('img/Zp8gL1OLinI.jpg')\"></div><div style=\"background-image:url('img/pitKu3u_-FI.jpg')\"></div></div>",
+ "hero": "<div class=\"dt\">09/10/2026 · SEXTA</div><div class=\"t1\">IBOVESPA</div><div class=\"t2\">206.900</div><div class=\"t3\">+7,7% NUM DIA</div><div class=\"t4\">Os 5 maiores influenciadores de finanças do Brasil: o que disseram nesta semana</div><div class=\"rostos\"><div style=\"background-image:url('img/pd0Ikbmqju4.jpg')\"></div><div style=\"background-image:url('img/hty8Gb5H4gw.jpg')\"></div><div style=\"background-image:url('img/KgH6dY7IEjk.jpg')\"></div><div style=\"background-image:url('img/Zp8gL1OLinI.jpg')\"></div><div style=\"background-image:url('img/pitKu3u_-FI.jpg')\"></div></div>",
  "falas": [
   {
    "id": "f1",
    "fundo": "img/pd0Ikbmqju4.jpg",
-   "fala": "DêÂ³lar abaixo de cinco reais e a bolsa no maior nêÂ­vel da histêÂ³ria. Eu vi os vêÂ­deos da semana dos cinco maiores influenciadores de finanêÂ§as do Brasil. Olha os nêÂºmeros.",
-   "fonte": "<b>Ranking:</b> Anbima FInfluence, 10êÂª ediêÂ§êÂ£o êÂ· <b>VêÂ­deos:</b> YouTube, 03 a 08/10/2026",
+   "fala": "Dólar abaixo de cinco reais e a bolsa no maior nível da história. Eu vi os vídeos da semana dos cinco maiores influenciadores de finanças do Brasil. Olha os números.",
+   "fonte": "<b>Ranking:</b> Anbima FInfluence, 10ª edição · <b>Vídeos:</b> YouTube, 03 a 08/10/2026",
    "destaque": [
-    "dêÂ³lar",
+    "dólar",
     "bolsa",
-    "histêÂ³ria"
+    "história"
    ]
   },
   {
    "id": "f2",
    "fundo": "img/pd0Ikbmqju4.jpg",
-   "fala": "O Primo Rico mostrou: na segunda-feira, a bolsa subiu sete vêÂ­rgula sete por cento num dia sêÂ³. Recorde histêÂ³rico. A B3 chegou a pausar as negociaêÂ§êÂµes.",
+   "fala": "O Primo Rico mostrou: na segunda-feira, a bolsa subiu sete vírgula sete por cento num dia só. Recorde histórico. A B3 chegou a pausar as negociações.",
    "ficha": {
     "nome": "O Primo Rico",
-    "canal": "Thiago Nigro êÂ· 07/10 êÂ· 297 mil views",
-    "rk": "TOP 10 êÂ· ANBIMA",
+    "canal": "Thiago Nigro · 07/10 · 297 mil views",
+    "rk": "TOP 10 · ANBIMA",
     "foto": "img/pd0Ikbmqju4.jpg"
    },
    "numero": {
-    "k": "Ibovespa êÂ· segunda, 05/10",
+    "k": "Ibovespa · segunda, 05/10",
     "pre": "+",
     "ate": 7.7,
     "dec": 1,
     "unid": "%",
     "cor": "#2bff88",
-    "seta": "ê¢âÂ²",
+    "seta": "▲",
     "l": "fechou em 206.900 pontos, recorde",
     "em": "subiu"
    },
@@ -46,33 +46,33 @@
      206.9
     ],
     "cor": "#2bff88",
-    "rotulo": "MIL PONTOS êÂ· Vêâ°SPERA ê¢â â MêÂXIMA ê¢â â FECHAMENTO",
+    "rotulo": "MIL PONTOS · VÉSPERA → MÁXIMA → FECHAMENTO",
     "em": "subiu"
    },
    "caixa": {
     "k": "O Primo Rico disse",
-    "q": "A B3 chegou a pausar as negociaêÂ§êÂµes por alguns minutos.",
-    "w": "vêÂ­deo de 07/10/2026",
+    "q": "A B3 chegou a pausar as negociações por alguns minutos.",
+    "w": "vídeo de 07/10/2026",
     "em": "pausar"
    },
-   "fonte": "<b>Fonte:</b> O Primo Rico, YouTube, 07/10/2026 êÂ· ê¢â¬ÅBrasil voando: Ibovespa recorde, dêÂ³lar e juros caindoê¢â¬Â",
+   "fonte": "<b>Fonte:</b> O Primo Rico, YouTube, 07/10/2026 · “Brasil voando: Ibovespa recorde, dólar e juros caindo”",
    "destaque": [
     "recorde",
-    "histêÂ³rico",
+    "histórico",
     "pausar"
    ]
   },
   {
    "id": "f3",
    "fundo": "img/pd0Ikbmqju4.jpg",
-   "fala": "E os bancos e corretoras dispararam. A xis pêÂª subiu quase trinta e cinco por cento. A Magalu, vinte e quatro.",
+   "fala": "E os bancos e corretoras dispararam. A xis pê subiu quase trinta e cinco por cento. A Magalu, vinte e quatro.",
    "numero": {
-    "k": "XP êÂ· em um dia",
+    "k": "XP · em um dia",
     "pre": "+",
     "ate": 35,
     "unid": "%",
     "cor": "#2bff88",
-    "seta": "ê¢âÂ²",
+    "seta": "▲",
     "l": "quase 35%, segundo O Primo Rico",
     "em": "XP"
    },
@@ -105,46 +105,46 @@
   {
    "id": "f4",
    "fundo": "img/hty8Gb5H4gw.jpg",
-   "fala": "O Economista Sincero, nêÂºmero dois da Anbima, foi alêÂ©m. Com o dêÂ³lar a quatro e noventa e oito, ele aposta na bolsa a duzentos e cinquenta mil pontos.",
+   "fala": "O Economista Sincero, número dois da Anbima, foi além. Com o dólar a quatro e noventa e oito, ele aposta na bolsa a duzentos e cinquenta mil pontos.",
    "ficha": {
     "nome": "Economista Sincero",
-    "canal": "05/10 êÂ· 246 mil views",
-    "rk": "NêÂº 2 êÂ· ANBIMA",
+    "canal": "05/10 · 246 mil views",
+    "rk": "Nº 2 · ANBIMA",
     "foto": "img/hty8Gb5H4gw.jpg"
    },
    "numero": {
-    "k": "DêÂ³lar êÂ· apêÂ³s o 1êÂº turno",
+    "k": "Dólar · após o 1º turno",
     "pre": "R$",
     "de": 5.2,
     "ate": 4.98,
     "dec": 2,
     "cor": "#ff5a4f",
-    "seta": "ê¢âÂ¼",
+    "seta": "▼",
     "l": "queda de mais de 4% em um dia",
-    "em": "dêÂ³lar"
+    "em": "dólar"
    },
    "caixa": {
     "k": "O Economista Sincero disse",
     "q": "Eu acredito em Ibovespa em 250 mil pontos.",
-    "w": "vêÂ­deo de 05/10/2026",
+    "w": "vídeo de 05/10/2026",
     "em": "aposta"
    },
-   "fonte": "<b>Fonte:</b> Economista Sincero, YouTube, 05/10/2026 êÂ· ê¢â¬ÅIbovespa 300.000 pontos? DêÂ³lar R$ 4,50?ê¢â¬Â",
+   "fonte": "<b>Fonte:</b> Economista Sincero, YouTube, 05/10/2026 · “Ibovespa 300.000 pontos? Dólar R$ 4,50?”",
    "destaque": [
-    "alêÂ©m",
+    "além",
     "aposta"
    ]
   },
   {
    "id": "f5",
    "fundo": "img/GvjXhXRg62M.jpg",
-   "fala": "E ele mostrou as casas de apostas: oitenta e quatro por cento de chance de vitêÂ³ria do FlêÂ¡vio Bolsonaro no segundo turno.",
+   "fala": "E ele mostrou as casas de apostas: oitenta e quatro por cento de chance de vitória do Flávio Bolsonaro no segundo turno.",
    "numero": {
-    "k": "Polymarket êÂ· chance de vitêÂ³ria",
+    "k": "Polymarket · chance de vitória",
     "ate": 84,
     "unid": "%",
     "cor": "#ffd23f",
-    "l": "FlêÂ¡vio Bolsonaro no 2êÂº turno (25/10). Ricardo Amorim citou 85%",
+    "l": "Flávio Bolsonaro no 2º turno (25/10). Ricardo Amorim citou 85%",
     "em": "84"
    },
    "carimbo": {
@@ -152,7 +152,7 @@
     "em": "chance",
     "cor": "#ffd23f"
    },
-   "fonte": "<b>Fonte:</b> Economista Sincero, YouTube, 08/10/2026 êÂ· Ricardo Amorim, YouTube, 05/10/2026 êÂ· casas de apostas nêÂ£o sêÂ£o pesquisa eleitoral",
+   "fonte": "<b>Fonte:</b> Economista Sincero, YouTube, 08/10/2026 · Ricardo Amorim, YouTube, 05/10/2026 · casas de apostas não são pesquisa eleitoral",
    "destaque": [
     "apostas",
     "segundo",
@@ -162,76 +162,76 @@
   {
    "id": "f6",
    "fundo": "img/KgH6dY7IEjk.jpg",
-   "fala": "Mas a polêÂªmica da semana veio do Ricardo Amorim: o trêÂ¡fico de drogas vai entrar na conta do PIB brasileiro.",
+   "fala": "Mas a polêmica da semana veio do Ricardo Amorim: o tráfico de drogas vai entrar na conta do PIB brasileiro.",
    "ficha": {
     "nome": "Ricardo Amorim",
-    "canal": "08/10 êÂ· ê¢â¬ÅTrêÂ¡fico vai contar no PIBê¢â¬Â",
-    "rk": "NêÂº 3 êÂ· ANBIMA",
+    "canal": "08/10 · “Tráfico vai contar no PIB”",
+    "rk": "Nº 3 · ANBIMA",
     "foto": "img/KgH6dY7IEjk.jpg"
    },
    "numero": {
-    "k": "Atividades ilêÂ­citas e informais",
+    "k": "Atividades ilícitas e informais",
     "ate": 15,
     "unid": "% do PIB",
     "cor": "#ffd23f",
     "l": "estimativa Etco com FGV Ibre para 2021, citada por ele",
-    "em": "trêÂ¡fico"
+    "em": "tráfico"
    },
    "carimbo": {
-    "txt": "POLêÅ MICA",
+    "txt": "POLÊMICA",
     "em": "PIB"
    },
-   "fonte": "<b>Fonte:</b> Ricardo Amorim, YouTube, 08/10/2026 êÂ· nova metodologia do IBGE a partir de 2028",
+   "fonte": "<b>Fonte:</b> Ricardo Amorim, YouTube, 08/10/2026 · nova metodologia do IBGE a partir de 2028",
    "destaque": [
-    "polêÂªmica",
-    "trêÂ¡fico",
+    "polêmica",
+    "tráfico",
     "drogas"
    ]
   },
   {
    "id": "f7",
    "fundo": "img/KgH6dY7IEjk.jpg",
-   "fala": "Calma: nêÂ£o vira legal. A partir de dois mil e vinte e oito, o IBGE sêÂ³ passa a contar o que jêÂ¡ acontece. E com o PIB maior, a dêÂ­vida parece menor.",
+   "fala": "Calma: não vira legal. A partir de dois mil e vinte e oito, o IBGE só passa a contar o que já acontece. E com o PIB maior, a dívida parece menor.",
    "caixa": {
     "k": "Ricardo Amorim disse",
-    "q": "Isso nêÂ£o significa que o trêÂ¡fico vai passar a ser uma atividade legal.",
-    "w": "vêÂ­deo de 08/10/2026"
+    "q": "Isso não significa que o tráfico vai passar a ser uma atividade legal.",
+    "w": "vídeo de 08/10/2026"
    },
    "numero": {
-    "k": "IBGE êÂ· nova conta do PIB",
+    "k": "IBGE · nova conta do PIB",
     "ate": 2028,
     "cor": "#fff",
-    "l": "Reino Unido, ItêÂ¡lia e Espanha jêÂ¡ fazem isso",
+    "l": "Reino Unido, Itália e Espanha já fazem isso",
     "em": "partir",
     "cru": true
    },
    "fonte": "<b>Fonte:</b> Ricardo Amorim, YouTube, 08/10/2026",
    "destaque": [
     "calma",
-    "dêÂ­vida",
+    "dívida",
     "menor"
    ]
   },
   {
    "id": "f8",
    "fundo": "img/Zp8gL1OLinI.jpg",
-   "fala": "E o Bruno Perini, nêÂºmero um da Anbima, mostrou outro caminho: comprou um apartamento em leilêÂ£o por setecentos e cinquenta mil e vendeu por um milhêÂ£o trezentos e sessenta.",
+   "fala": "E o Bruno Perini, número um da Anbima, mostrou outro caminho: comprou um apartamento em leilão por setecentos e cinquenta mil e vendeu por um milhão trezentos e sessenta.",
    "ficha": {
     "nome": "Bruno Perini",
-    "canal": "VocêÂª MAIS Rico êÂ· 08/10 êÂ· 28 mil views",
-    "rk": "NêÂº 1 êÂ· ANBIMA",
+    "canal": "Você MAIS Rico · 08/10 · 28 mil views",
+    "rk": "Nº 1 · ANBIMA",
     "foto": "img/Zp8gL1OLinI.jpg"
    },
    "numero": {
-    "k": "Venda do apartamento êÂ· Curitiba",
+    "k": "Venda do apartamento · Curitiba",
     "pre": "R$",
     "de": 0.75,
     "ate": 1.36,
     "unid": "mi",
     "cor": "#2bff88",
-    "seta": "ê¢âÂ²",
-    "l": "comprado em leilêÂ£o por R$ 750 mil",
-    "em": "leilêÂ£o",
+    "seta": "▲",
+    "l": "comprado em leilão por R$ 750 mil",
+    "em": "leilão",
     "dur": 2.6,
     "dec": 2
    },
@@ -256,9 +256,9 @@
      }
     ]
    },
-   "fonte": "<b>Fonte:</b> Bruno Perini, YouTube, 08/10/2026 êÂ· ê¢â¬ÅQuanto dêÂ¡ para ganhar investindo em leilêÂ£o de imêÂ³veis?ê¢â¬Â",
+   "fonte": "<b>Fonte:</b> Bruno Perini, YouTube, 08/10/2026 · “Quanto dá para ganhar investindo em leilão de imóveis?”",
    "destaque": [
-    "leilêÂ£o",
+    "leilão",
     "outro",
     "caminho"
    ]
@@ -266,44 +266,44 @@
   {
    "id": "f9",
    "fundo": "img/Zp8gL1OLinI.jpg",
-   "fala": "Na conta dele, deu dois vêÂ­rgula cinco por cento ao mêÂªs, lêÂ­quido. A renda fixa paga um por cento, bruto.",
+   "fala": "Na conta dele, deu dois vírgula cinco por cento ao mês, líquido. A renda fixa paga um por cento, bruto.",
    "numero": {
-    "k": "Rentabilidade êÂ· leilêÂ£o",
+    "k": "Rentabilidade · leilão",
     "ate": 2.54,
     "dec": 2,
-    "unid": "% ao mêÂªs",
+    "unid": "% ao mês",
     "cor": "#2bff88",
-    "l": "lêÂ­quida, segundo ele êÂ· renda fixa: ~1% ao mêÂªs bruto",
+    "l": "líquida, segundo ele · renda fixa: ~1% ao mês bruto",
     "em": "2"
    },
-   "fonte": "<b>Fonte:</b> Bruno Perini, YouTube, 08/10/2026 êÂ· resultado de uma operaêÂ§êÂ£o, nêÂ£o êÂ© promessa de retorno",
+   "fonte": "<b>Fonte:</b> Bruno Perini, YouTube, 08/10/2026 · resultado de uma operação, não é promessa de retorno",
    "destaque": [
-    "lêÂ­quido",
+    "líquido",
     "bruto"
    ]
   },
   {
    "id": "f10",
    "fundo": "img/pitKu3u_-FI.jpg",
-   "fala": "E no Os Economistas, o recado foi direto: se o Lula ganhar, o Brasil nêÂ£o vira Venezuela. Mas se mudar, o espaêÂ§o pra subir êÂ© grande. Segundo turno: vinte e cinco de outubro.",
+   "fala": "E no Os Economistas, o recado foi direto: se o Lula ganhar, o Brasil não vira Venezuela. Mas se mudar, o espaço pra subir é grande. Segundo turno: vinte e cinco de outubro.",
    "ficha": {
     "nome": "Os Economistas",
-    "canal": "Podcast êÂ· 03/10 êÂ· ê¢â¬ÅLula ou FlêÂ¡vio?ê¢â¬Â",
-    "rk": "TOP 10 êÂ· ANBIMA",
+    "canal": "Podcast · 03/10 · “Lula ou Flávio?”",
+    "rk": "TOP 10 · ANBIMA",
     "foto": "img/pitKu3u_-FI.jpg"
    },
    "caixa": {
     "k": "Convidado do Os Economistas",
-    "q": "Se, por exemplo, Lula ganhar, pegar um quarto mandato, o Brasil nêÂ£o vai virar Venezuela necessariamente.",
-    "w": "vêÂ­deo de 03/10/2026",
+    "q": "Se, por exemplo, Lula ganhar, pegar um quarto mandato, o Brasil não vai virar Venezuela necessariamente.",
+    "w": "vídeo de 03/10/2026",
     "em": "Venezuela"
    },
    "numero": {
-    "k": "2êÂº turno",
+    "k": "2º turno",
     "ate": 25,
     "unid": "/10",
     "cor": "#ffd23f",
-    "l": "o mercado vai reagir a cada pesquisa atêÂ© lêÂ¡",
+    "l": "o mercado vai reagir a cada pesquisa até lá",
     "em": "Segundo"
    },
    "carimbo": {
@@ -320,18 +320,18 @@
   {
    "id": "f11",
    "fundo": "img/pd0Ikbmqju4.jpg",
-   "fala": "E vocêÂª? Acha que a bolsa chega nos duzentos e cinquenta mil? Comente aqui o seu palpite.",
+   "fala": "E você? Acha que a bolsa chega nos duzentos e cinquenta mil? Comente aqui o seu palpite.",
    "numero": {
     "k": "Seu palpite",
     "ate": 250,
     "unid": "mil?",
     "cor": "#ffd23f",
-    "l": "comenta: sim ou nêÂ£o, e por quêÂª",
+    "l": "comenta: sim ou não, e por quê",
     "em": "250"
    },
-   "fonte": "<b>NêÂ£o êÂ© recomendaêÂ§êÂ£o de investimento.</b> Resumo do que os influenciadores disseram, com a fonte de cada nêÂºmero",
+   "fonte": "<b>Não é recomendação de investimento.</b> Resumo do que os influenciadores disseram, com a fonte de cada número",
    "destaque": [
-    "vocêÂª",
+    "você",
     "palpite"
    ],
    "limpa": true
@@ -339,22 +339,22 @@
   {
    "id": "f12",
    "fundo": "img/cta.jpg",
-   "fala": "Enquanto o mercado discute eleiêÂ§êÂ£o, a inteligêÂªncia artificial jêÂ¡ estêÂ¡ mudando o trabalho. Se prepare pra gestêÂ£o de agentes de IA: curso gratuito no ARCKHê ponto club.",
-   "hero": "<div class=\"t1\" style=\"font-size:96px\">GESTêÆO DE</div><div class=\"t5\">AGENTES DE IA</div><img class=\"arte\" src=\"img/cta.jpg\">",
+   "fala": "Enquanto o mercado discute eleição, a inteligência artificial já está mudando o trabalho. Se prepare pra gestão de agentes de IA: curso gratuito no inema ponto club.",
+   "hero": "<div class=\"t1\" style=\"font-size:96px\">GESTÃO DE</div><div class=\"t5\">AGENTES DE IA</div><img class=\"arte\" src=\"img/cta.jpg\">",
    "caixa": {
     "tipo": "cta",
-    "a": "ARCKHê AI",
-    "b": "Curso gratuito: gestêÂ£o de agentes de IA. Manda pra quem investe.",
-    "em": "gestêÂ£o"
+    "a": "ARCKHÉ AI.CLUB",
+    "b": "Curso gratuito: gestão de agentes de IA. Manda pra quem investe.",
+    "em": "gestão"
    },
-   "fonte": "<b>ARCKHê AI</b> êÂ· cursos gratuitos de tecnologia e IA",
+   "fonte": "<b>linnoff88-dev.github.io/arckhe-contaviral</b> · cursos gratuitos de tecnologia e IA",
    "destaque": [
-    "inteligêÂªncia",
+    "inteligência",
     "artificial",
-    "gestêÂ£o",
+    "gestão",
     "agentes",
     "gratuito",
-    "ARCKHê"
+    "inema"
    ],
    "limpa": true
   }
