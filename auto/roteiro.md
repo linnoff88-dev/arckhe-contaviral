@@ -57,12 +57,12 @@ Regras das `falas`:
 - **Texto falado (`fala`), no tom do Nei:**
   - Tratar por "você" (nunca "tu", "teu", "te prepara"; o Nei pediu em 10/10/2026), frases curtas.
   - Escrever TODOS os números e anos por extenso, sem algarismo: "sete vírgula sete por cento", "dois mil e vinte e oito".
-  - Siglas lidas como se fala ("í bê ésse" para IBS, "cê bê ésse" para CBS, "méi" para MEI, "ispédi" para SPED, "imposto de renda" para IR, "cê ene pê jota" para CNPJ). Endereço do governo se fala sem "ponto": "gov bê érre". Na tela (`caixa`, `fonte`) continua a sigla escrita. O CTA "inema ponto club" não muda. Sem emoji.
+  - Siglas lidas como se fala ("í bê ésse" para IBS, "cê bê ésse" para CBS, "méi" para MEI, "ispédi" para SPED, "imposto de renda" para IR, "cê ene pê jota" para CNPJ). Endereço do governo se fala sem "ponto": "gov bê érre". Na tela (`caixa`, `fonte`) continua a sigla escrita. O CTA "ARCKHÉ ponto club" não muda. Sem emoji.
 - **`em` (âncora):** uma palavra comum que está na fala, nunca um número.
 - **Penúltima fala:** gancho de comentário. É uma pergunta que chama a pessoa a contar onde ela está e como é aí (Nei, 13/10/2026): "Você é contador ou empresário? Como isso afeta você? Comente aqui" (adapte ao tema: de onde você está assistindo, como está o seu escritório, se o seu negócio já sentiu a mudança), com `"limpa": true`. A `fonte` dela é "<b>Não substitui orientação de um contador.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
 - **Última fala:** CTA com `fundo` "img/cta.jpg" e `"limpa": true`.
-  - Fala: uma ponte curta do tema para a IA, mais "Você pode aprender isso no inema ponto club, com cursos gratuitos." (Nei, 13/10/2026: o CTA diz que dá pra APRENDER no linnoff88-dev.github.io/arckhe-contaviral)
-  - O CTA é SEMPRE só o linnoff88-dev.github.io/arckhe-contaviral: não citar canal do YouTube, ARCKHÉ AI TIA, Inema Pro, "vídeo longo", "se inscreva" nem outro destino.
+  - Fala: uma ponte curta do tema para a IA, mais "Você pode aprender isso no ARCKHÉ ponto club, com cursos gratuitos." (Nei, 13/10/2026: o CTA diz que dá pra APRENDER no linnoff88-dev.github.io/arckhe-contaviral)
+  - O CTA é SEMPRE só o linnoff88-dev.github.io/arckhe-contaviral: não citar canal do YouTube, ARCKHÉ AI TIA, ARCKHÉ Pro, "vídeo longo", "se inscreva" nem outro destino.
   - `hero` igual ao da referência (GESTÃO DE / AGENTES DE IA / img/cta.jpg).
   - `caixa` tipo cta com "ARCKHÉ AI.CLUB".
 - **Contabilidade e tributos (regras duras):**
