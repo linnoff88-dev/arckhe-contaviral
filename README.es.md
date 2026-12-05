@@ -1,6 +1,6 @@
 # contaviral
 
-[![contaviral — radar contable](guia/assets/banner-es.jpg)](https://inematds.github.io/contaviral/guia/es/)
+[![contaviral — radar contable](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-contaviral/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ contaviral hace, solo, videos cortos (9:16) con el resumen de lo que dijeron los
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/contaviral/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-contaviral/guia/es/**
 
 ## Los 10 canales
 
@@ -24,7 +24,7 @@ Central do Microempreendedor · Sua Contadora · Flávia Holanda Gaeta · Gerand
 |---|---|---|---|
 | 1 | Lista los videos de los canales del período (solo metadatos) | `coleta/listar.py` (llamado por `auto/rodar.sh`) | ⚙️ script |
 | 2 | Elige 1 video por canal (el más visto), sin repetir videos ya usados | `auto/rodar.sh` + `auto/usados.py` | ⚙️ script |
-| 3 | Toma el subtítulo de YouTube; si no lo hay, descarga el audio y lo transcribe localmente (inemavox, Whisper large-v3) | `coleta/transcrever.sh` + `coleta/legenda_yt.py` | ⚙️ script |
+| 3 | Toma el subtítulo de YouTube; si no lo hay, descarga el audio y lo transcribe localmente (arckhevox, Whisper large-v3) | `coleta/transcrever.sh` + `coleta/legenda_yt.py` | ⚙️ script |
 | 4 | Escribe `base.md` (hecho + fragmento literal), `roteiro.json` y `legenda.txt` | `claude -p` con `auto/roteiro.md` | 🤖 `claude -p` |
 | 5 | Verifica fragmentos, números escritos en letras, 5+ temas y el aviso "No sustituye la orientación de un contador"; 1 corrección | `auto/checar.py` | ⚙️ script |
 | 6 | Avatar de Nei en el estudio HeyGen (suscripción); si falla, foto + voz de Nei | `motor/avatar_heygen.sh` / `motor/narrar.py` | ⚙️ script |

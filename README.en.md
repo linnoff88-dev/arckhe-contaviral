@@ -1,6 +1,6 @@
 # contaviral
 
-[![contaviral — accounting radar](guia/assets/banner-en.jpg)](https://inematds.github.io/contaviral/guia/en/)
+[![contaviral — accounting radar](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-contaviral/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ contaviral makes, on its own, short videos (9:16) summing up what the 10 biggest
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://inematds.github.io/contaviral/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-contaviral/guia/en/**
 
 ## The 10 channels
 
@@ -24,7 +24,7 @@ Central do Microempreendedor · Sua Contadora · Flávia Holanda Gaeta · Gerand
 |---|---|---|---|
 | 1 | Lists the channels' videos for the period (metadata only) | `coleta/listar.py` (called by `auto/rodar.sh`) | ⚙️ script |
 | 2 | Picks 1 video per channel (the most viewed), never repeating a video already used | `auto/rodar.sh` + `auto/usados.py` | ⚙️ script |
-| 3 | Takes the YouTube caption; if there isn't one, downloads the audio and transcribes locally (inemavox, Whisper large-v3) | `coleta/transcrever.sh` + `coleta/legenda_yt.py` | ⚙️ script |
+| 3 | Takes the YouTube caption; if there isn't one, downloads the audio and transcribes locally (arckhevox, Whisper large-v3) | `coleta/transcrever.sh` + `coleta/legenda_yt.py` | ⚙️ script |
 | 4 | Writes `base.md` (fact + literal excerpt), `roteiro.json` and `legenda.txt` | `claude -p` with `auto/roteiro.md` | 🤖 `claude -p` |
 | 5 | Checks excerpts, numbers spelled out, 5+ topics and the notice "Não substitui orientação de um contador" (It does not replace guidance from an accountant); 1 correction | `auto/checar.py` | ⚙️ script |
 | 6 | Nei's avatar in the HeyGen studio (subscription); if it fails, Nei's photo + voice | `motor/avatar_heygen.sh` / `motor/narrar.py` | ⚙️ script |
