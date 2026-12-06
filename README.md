@@ -52,7 +52,7 @@ Agenda (`systemd/contaviral-*.timer`): geração às 10:00 (diário seg–sex, s
 - Lei, instrução normativa, portaria, alíquota, prazo e valor só como estão na fala do influenciador.
 - Proposta, projeto ou regulamentação pendente não é regra em vigor (carimbo PROPOSTA).
 - Política sem lado; propaganda do influenciador (curso, mentoria, escritório) não entra; "pague menos imposto" não vira manchete.
-- Fala no tom do Nei, tratando por "você", com números por extenso. Fim: pergunta para comentar e CTA do https://linnoff88-dev.github.io/arckhe-contaviral.
+- Fala no tom do Nei, tratando por "você", com números por extenso. Fim: pergunta para comentar e CTA do https://linnoff88-dev.github.io/arckhe-contaviral/
 - HeyGen só pelo estúdio da assinatura. A oferta de troca de plano é sempre recusada.
 
 ## Licença
