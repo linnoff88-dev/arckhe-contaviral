@@ -130,12 +130,12 @@ for f in F:
     fala = f.get("fala", "")
     if re.search(r"\b(tu|teu|tua|teus|tuas|ti|contigo|te prepara)\b", fala, re.I):
         erros.append(f"{f.get('id')}: trata por 'tu' (usar 'você'): {fala[:80]}")
-    if re.search(r"ARCKHê pro\b|v[ií]deo longo|inscrev|canal do youtube", fala, re.I):
-        erros.append(f"{f.get('id')}: CTA é só o ARCKHê AI (sem canal do YouTube nem vídeo longo): {fala[:80]}")
+    if re.search(r"ARCKHÉ pro\b|v[ií]deo longo|inscrev|canal do youtube", fala, re.I):
+        erros.append(f"{f.get('id')}: CTA é só o ARCKHÉ AI (sem canal do YouTube nem vídeo longo): {fala[:80]}")
 if not LONGO and F and R.get("hero") and any(F[0].get(k) for k in ("numero", "ficha", "caixa", "carimbo")):
     erros.append("f1 com numero/ficha/caixa/carimbo por cima do hero (o número já está no hero)")
-if F and "ARCKHê" not in F[-1].get("fala", "").lower():
-    erros.append("última fala sem CTA do ARCKHê")
+if F and "ARCKHÉ" not in F[-1].get("fala", "").lower():
+    erros.append("última fala sem CTA do ARCKHÉ")
 if "não substitui orientação de um contador" not in json.dumps(R, ensure_ascii=False).lower():
     erros.append("falta 'Não substitui orientação de um contador'")
 palavras = sum(len(f.get("fala", "").split()) for f in F)

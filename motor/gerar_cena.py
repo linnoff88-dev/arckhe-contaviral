@@ -124,7 +124,7 @@ NUMW = {"zero", "um", "uma", "dois", "duas", "tres", "quatro", "cinco", "seis", 
 TELA = {r"\bésse ú ésse\b": "SUS", r"\bcê bê ésse\b": "CBS", r"\bí bê ésse\b": "IBS", r"\bí ene ésse ésse\b": "INSS",
         r"\bdê érre é\b": "DRE", r"\bcê ene pê jota\b": "CNPJ", r"\bcê érre cê\b": "CRC", r"\bcê éfe cê\b": "CFC",
         r"\béfe gê tê ésse\b": "FGTS", r"\bí pê í\b": "IPI", r"\bí cê ême ésse\b": "ICMS", r"\bispédi\b": "SPED",
-        r"\bméis\b": "MEIs", r"\bméi\b": "MEI", r"\bdás\b": "DAS", r"\bARCKHê ponto club\b": "ARCKHê AI", r"\bARCKHê club\b": "ARCKHê AI"}
+        r"\bméis\b": "MEIs", r"\bméi\b": "MEI", r"\bdás\b": "DAS", r"\bARCKHÉ ponto club\b": "ARCKHÉ AI", r"\bARCKHÉ club\b": "ARCKHÉ AI"}
 
 
 def chamada(hero):
