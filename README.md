@@ -58,3 +58,11 @@ Agenda (`systemd/contaviral-*.timer`): geração às 10:00 (diário seg–sex, s
 ## Licença
 
 MIT.
+
+## Na mesma família (N4)
+
+Outros projetos do núcleo **N4** — Radar Viral — vídeos 9:16 por nicho:
+
+- [radar-pautas](https://linnoff88-dev.github.io/arckhe-radar-pautas/guia/)
+- [rtexjp](https://linnoff88-dev.github.io/arckhe-rtexjp/guia/)
+- [advviral](https://linnoff88-dev.github.io/arckhe-advviral/guia/)
